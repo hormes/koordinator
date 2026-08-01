@@ -1,0 +1,72 @@
+name: Daily AI Infra Digest
+
+on:
+  schedule:
+    - cron: "00 22 * * *"   # UTC 22:00 = 北京时间 06:00
+  workflow_dispatch: {}
+
+permissions:
+  contents: write            # 自动提交 artifacts / history 需要写权限
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run agent
+        env:
+          # —— LLM —— provider/model/base_url 在 config/sources.yaml，无需在此配；只给 key
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          # 多后端池若用到额外 key，在此按 sources.yaml 的 api_key_env 追加映射，例如：
+          # GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+          # DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+
+          # —— 数据源 —— GITHUB_TOKEN 用内置 token 即可（已随 permissions: contents:write）
+          GITHUB_TOKEN: ${{ secrets.GH_PAT || github.token }}
+          JINA_API_KEY: ${{ secrets.JINA_API_KEY }}
+
+          # —— 邮件（Gmail SMTP）—— 非机密项直接写死，机密走 Secrets
+          MAIL_PROVIDER: smtp
+          SMTP_HOST: smtp.gmail.com
+          SMTP_PORT: "465"
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          # EMAIL_FROM 留空自动用 SMTP_USER
+          EMAIL_TO: ${{ vars.EMAIL_TO }}
+        # 失败自动重试：最多 attempts 次，间隔 interval 秒；重试安全依赖项目可重入设计——
+        # 若上次运行已生成当日归档（如仅邮件失败），重跑会走"只补发邮件"快捷路径，不重复抓取/调 Jina/LLM
+        run: |
+          attempts=3
+          interval=60
+          for i in $(seq 1 "${attempts}"); do
+            echo "==> agent attempt ${i}/${attempts}"
+            if python main.py; then
+              echo "agent succeeded on attempt ${i}"
+              exit 0
+            fi
+            echo "attempt ${i} failed"
+            if [ "${i}" -lt "${attempts}" ]; then
+              echo "retrying in ${interval}s..."
+              sleep "${interval}"
+            fi
+          done
+          echo "::error::agent failed after ${attempts} attempts"
+          exit 1
+
+      - name: Commit artifacts + history
+        if: always()   # 重试耗尽失败时也提交：归档即定稿，已生成的 raw_data.json 可支撑事后 resend 补发
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add artifacts/ data/
+          git diff --staged --quiet || git commit -m "chore: daily digest $(date -u +%F)"
+          git pull --rebase origin ${GITHUB_REF_NAME} || true
+          git push

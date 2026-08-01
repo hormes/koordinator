@@ -1,0 +1,96 @@
+{
+  "feed_url": "https://www.brendangregg.com/blog/rss.xml",
+  "source_name": "Brendan Gregg (eBPF 与火焰图祖师爷)",
+  "entries": [
+    {
+      "url": "http://www.brendangregg.com/blog//2026-02-07/why-i-joined-openai.html",
+      "title": "Why I joined OpenAI",
+      "summary": "The staggering and fast-growing cost of AI datacenters is a call for performance engineering like no other in history; it's not just about saving costs &ndash; it's about saving the planet. I have joined OpenAI to work on this challenge directly, with an initial focus on ChatGPT performance. The scale is extreme and the growth is mind-boggling. As a leader in datacenter performance, I've realized that performance engineering as we know it may not be enough &ndash; I'm thinking of new engineering methods so that we can find bigger optimizations than we have before, and find them faster.",
+      "source_name": "Brendan Gregg (eBPF 与火焰图祖师爷)",
+      "published_at": "2026-02-06T05:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "http://www.brendangregg.com/blog//2025-12-05/leaving-intel.html",
+      "title": "Leaving Intel",
+      "summary": "InnovatiON 2022 AI Flame Graphs GPU Flame Scope Harshad Sane SREcon APAC Cloud strategy Last day I've resigned from Intel and accepted a new opportunity. If you are an Intel employee, you might have seen my fairly long email that summarized what I did in my 3.5 years.",
+      "source_name": "Brendan Gregg (eBPF 与火焰图祖师爷)",
+      "published_at": "2025-12-04T05:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "http://www.brendangregg.com/blog//2025-11-28/ai-virtual-brendans.html",
+      "title": "On \"AI Brendans\" or \"Virtual Brendans\"",
+      "summary": "There are now multiple AI performance engineering agents that use or are trained on my work. Some are helper agents that interpret flame graphs or eBPF metrics, sometimes privately called AI Brendan; others have trained on my work to create a virtual Brendan that claims it can tune everything just like the real thing. These virtual Brendans sound like my brain has been uploaded to the cloud by someone who is now selling it (yikes!). I've been told it's even &quot;easy&quot;",
+      "source_name": "Brendan Gregg (eBPF 与火焰图祖师爷)",
+      "published_at": "2025-11-27T05:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "http://www.brendangregg.com/blog//2025-11-22/intel-is-listening.html",
+      "title": "Intel is listening, don't waste your shot",
+      "summary": "Intel's new CEO, Lip-Bu Tan, has made listening to customers a top priority, saying at Intel Vision earlier this year: &quot;Please be brutally honest with us. This is what I expect of you this week, and I believe harsh feedback is most valuable.&quot; I'd been in regular meetings with Intel for several years before I joined, and I had been giving them technical direction on various projects, including at times some brutal feedback.",
+      "source_name": "Brendan Gregg (eBPF 与火焰图祖师爷)",
+      "published_at": "2025-11-21T05:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "http://www.brendangregg.com/blog//2025-11-17/third-stage-engineering.html",
+      "title": "Third Stage Engineering",
+      "summary": "The real performance of any computer hardware in production is the result of the hardware, software, and tuning; the investment and sequence of these efforts can be pictured as a three-stage rocket: I recently presented this embarrassingly simple diagram to Intel's executive leadership, and at the time realized the value of sharing it publicly. The Internet is awash with comparisons about Intel (and other vendors’) product performance based on hardware performance alone, but the performance of software and then tuning can make a huge difference for your particular workload.",
+      "source_name": "Brendan Gregg (eBPF 与火焰图祖师爷)",
+      "published_at": "2025-11-16T05:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "http://www.brendangregg.com/blog//2025-08-04/when-to-hire-a-computer-performance-engineering-team-2025-part1.html",
+      "title": "When to Hire a Computer Performance Engineering Team (2025) part 1 of 2",
+      "summary": "As a leader in computer performance I've been asked by companies about how (and why) to form a performance engineering team, and as this is broadly useful I'll share my advice here. Large tech companies in the US hire performance engineers (under that or other titles) to ensure that infrastructure costs and service latency don't grow too high, and that their service is reliable under peak load.",
+      "source_name": "Brendan Gregg (eBPF 与火焰图祖师爷)",
+      "published_at": "2025-08-03T06:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "http://www.brendangregg.com/blog//2025-05-22/3-years-of-extremely-remote-work.html",
+      "title": "3 Years of Extremely Remote Work",
+      "summary": "In the last 3 years I've attended 77 meetings that began between 1am and 6am, roughly once every two weeks, followed by my usual 7am start, Monday to Saturday. I'm working remotely from Australia for a US firm (Intel) who does not have a local office here. I'm not complaining. I work weird hours, but I don't think I work too many. I'm writing this post because there are some misconceptions and assumptions about the lives of remote workers, and I thought I'd share my own details as an anecdote, along with some tips for others in a similar situation (US job from Asia).",
+      "source_name": "Brendan Gregg (eBPF 与火焰图祖师爷)",
+      "published_at": "2025-05-21T06:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "http://www.brendangregg.com/blog//2025-05-01/doom-gpu-flame-graphs.html",
+      "title": "Doom GPU Flame Graphs",
+      "summary": "AI Flame Graphs are now open source and include Intel Battlemage GPU support, which means it can also generate full-stack GPU flame graphs for providing new insights into gaming performance, especially when coupled with FlameScope (an older open source project of mine).",
+      "source_name": "Brendan Gregg (eBPF 与火焰图祖师爷)",
+      "published_at": "2025-04-30T06:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "http://www.brendangregg.com/blog//2024-10-29/ai-flame-graphs.html",
+      "title": "AI Flame Graphs",
+      "summary": "Imagine halving the resource costs of AI and what that could mean for the planet and the industry -- based on extreme estimates such savings could reduce the total US power usage by over 10% by 20301. At Intel we've been creating a new analyzer tool to help reduce AI costs called AI Flame Graphs: a visualization that shows an AI accelerator or GPU hardware profile along with the full software stack, based on my CPU flame graphs. Our first version is available to customers in the Intel Tiber AI Cloud as a preview for the Intel Data Center GPU Max Series (previously called Ponte Vecchio).",
+      "source_name": "Brendan Gregg (eBPF 与火焰图祖师爷)",
+      "published_at": "2024-10-28T05:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "http://www.brendangregg.com/blog//2024-07-22/no-more-blue-fridays.html",
+      "title": "No More Blue Fridays",
+      "summary": "In the future, computers will not crash due to bad software updates, even those updates that involve kernel code. In the future, these updates will push eBPF code. Friday July 19th provided an unprecedented example of the inherent dangers of kernel programming, and has been called the largest outage in the history of information technology. Windows computers around the world encountered blue-screens-of-death and boot loops, causing outages for hospitals, airlines, banks, grocery stores, media broadcasters, and more.",
+      "source_name": "Brendan Gregg (eBPF 与火焰图祖师爷)",
+      "published_at": "2024-07-21T06:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    }
+  ]
+}

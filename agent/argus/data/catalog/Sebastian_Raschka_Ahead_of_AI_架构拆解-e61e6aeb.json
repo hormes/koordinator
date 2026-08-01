@@ -1,0 +1,186 @@
+{
+  "feed_url": "https://magazine.sebastianraschka.com/feed",
+  "source_name": "Sebastian Raschka (Ahead of AI 架构拆解)",
+  "entries": [
+    {
+      "url": "https://magazine.sebastianraschka.com/p/controlling-reasoning-effort-in-llms",
+      "title": "Controlling Reasoning Effort in LLMs",
+      "summary": "How LLMs Learn Low-, Medium-, and High-Effort Reasoning Modes",
+      "source_name": "Sebastian Raschka (Ahead of AI 架构拆解)",
+      "published_at": "2026-07-18T03:16:09+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://magazine.sebastianraschka.com/p/using-local-coding-agents",
+      "title": "Using Local Coding Agents",
+      "summary": "Using Open-Weight Models in Local Coding Harnesses as an Alternative to Claude Code and Codex Subscriptions",
+      "source_name": "Sebastian Raschka (Ahead of AI 架构拆解)",
+      "published_at": "2026-06-27T03:21:58+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://magazine.sebastianraschka.com/p/llm-research-papers-2026-part1",
+      "title": "LLM Research Papers: The 2026 List (January to May)",
+      "summary": "A curated roundup of notable LLM research papers that came out this year",
+      "source_name": "Sebastian Raschka (Ahead of AI 架构拆解)",
+      "published_at": "2026-06-06T03:16:22+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://magazine.sebastianraschka.com/p/recent-developments-in-llm-architectures",
+      "title": "Recent Developments in LLM Architectures: KV Sharing, mHC, and Compressed Attention",
+      "summary": "From Gemma 4 to DeepSeek V4, How New Open-Weight LLMs Are Reducing Long-Context Costs",
+      "source_name": "Sebastian Raschka (Ahead of AI 架构拆解)",
+      "published_at": "2026-05-16T03:33:51+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://magazine.sebastianraschka.com/p/workflow-for-understanding-llms",
+      "title": "My Workflow for Understanding LLM Architectures",
+      "summary": "A learning-oriented workflow for understanding new open-weight model releases",
+      "source_name": "Sebastian Raschka (Ahead of AI 架构拆解)",
+      "published_at": "2026-04-18T03:24:36+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://magazine.sebastianraschka.com/p/components-of-a-coding-agent",
+      "title": "Components of A Coding Agent",
+      "summary": "How coding agents use tools, memory, and repo context to make LLMs work better in practice",
+      "source_name": "Sebastian Raschka (Ahead of AI 架构拆解)",
+      "published_at": "2026-04-04T03:45:37+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://magazine.sebastianraschka.com/p/visual-attention-variants",
+      "title": "A Visual Guide to Attention Variants in Modern LLMs",
+      "summary": "From MHA and GQA to MLA, sparse attention, and hybrid architectures",
+      "source_name": "Sebastian Raschka (Ahead of AI 架构拆解)",
+      "published_at": "2026-03-22T03:55:40+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://magazine.sebastianraschka.com/p/a-dream-of-spring-for-open-weight",
+      "title": "A Dream of Spring for Open-Weight LLMs: 10 Architectures from Jan-Feb 2026",
+      "summary": "A Round Up And Comparison of 10 Open-Weight LLM Releases in Spring 2026",
+      "source_name": "Sebastian Raschka (Ahead of AI 架构拆解)",
+      "published_at": "2026-02-25T05:26:56+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://magazine.sebastianraschka.com/p/categories-of-inference-time-scaling",
+      "title": "Categories of Inference-Time Scaling for Improved LLM Reasoning",
+      "summary": "And an Overview of Recent Inference-Scaling Papers",
+      "source_name": "Sebastian Raschka (Ahead of AI 架构拆解)",
+      "published_at": "2026-01-24T03:23:18+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://magazine.sebastianraschka.com/p/state-of-llms-2025",
+      "title": "The State Of LLMs 2025: Progress, Problems, and Predictions",
+      "summary": "A 2025 review of large language models, from DeepSeek R1 and RLVR to inference-time scaling, benchmarks, architectures, and predictions for 2026.",
+      "source_name": "Sebastian Raschka (Ahead of AI 架构拆解)",
+      "published_at": "2025-12-30T04:22:26+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://magazine.sebastianraschka.com/p/llm-research-papers-2025-part2",
+      "title": "LLM Research Papers: The 2025 List (July to December)",
+      "summary": "In June, I shared a bonus article with my curated and bookmarked research paper lists to the paid subscribers who make this Substack possible.",
+      "source_name": "Sebastian Raschka (Ahead of AI 架构拆解)",
+      "published_at": "2025-12-30T04:15:39+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://magazine.sebastianraschka.com/p/technical-deepseek",
+      "title": "From DeepSeek V3 to V3.2: Architecture, Sparse Attention, and RL Updates",
+      "summary": "Understanding How DeepSeek's Flagship Open-Weight Models Evolved",
+      "source_name": "Sebastian Raschka (Ahead of AI 架构拆解)",
+      "published_at": "2025-12-03T04:03:33+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://magazine.sebastianraschka.com/p/beyond-standard-llms",
+      "title": "Beyond Standard LLMs",
+      "summary": "Linear Attention Hybrids, Text Diffusion, Code World Models, and Small Recursive Transformers",
+      "source_name": "Sebastian Raschka (Ahead of AI 架构拆解)",
+      "published_at": "2025-11-04T05:06:07+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://magazine.sebastianraschka.com/p/llm-evaluation-4-approaches",
+      "title": "Understanding the 4 Main Approaches to LLM Evaluation (From Scratch)",
+      "summary": "Multiple-Choice Benchmarks, Verifiers, Leaderboards, and LLM Judges with Code Examples",
+      "source_name": "Sebastian Raschka (Ahead of AI 架构拆解)",
+      "published_at": "2025-10-05T03:12:32+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://magazine.sebastianraschka.com/p/qwen3-from-scratch",
+      "title": "Understanding and Implementing Qwen3 From Scratch",
+      "summary": "A Detailed Look at One of the Leading Open-Source LLMs",
+      "source_name": "Sebastian Raschka (Ahead of AI 架构拆解)",
+      "published_at": "2025-09-06T03:10:21+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://magazine.sebastianraschka.com/p/from-gpt-2-to-gpt-oss-analyzing-the",
+      "title": "From GPT-2 to gpt-oss: Analyzing the Architectural Advances",
+      "summary": "And How They Stack Up Against Qwen3",
+      "source_name": "Sebastian Raschka (Ahead of AI 架构拆解)",
+      "published_at": "2025-08-09T03:23:07+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://magazine.sebastianraschka.com/p/the-big-llm-architecture-comparison",
+      "title": "The Big LLM Architecture Comparison",
+      "summary": "From DeepSeek-V3 to Kimi K2: A Look At Modern LLM Architecture Design",
+      "source_name": "Sebastian Raschka (Ahead of AI 架构拆解)",
+      "published_at": "2025-07-19T03:11:10+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://magazine.sebastianraschka.com/p/llm-research-papers-2025-list-one",
+      "title": "LLM Research Papers: The 2025 List (January to June)",
+      "summary": "A topic-organized collection of 200+ LLM research papers from 2025",
+      "source_name": "Sebastian Raschka (Ahead of AI 架构拆解)",
+      "published_at": "2025-07-01T03:11:45+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://magazine.sebastianraschka.com/p/coding-the-kv-cache-in-llms",
+      "title": "Understanding and Coding the KV Cache in LLMs from Scratch",
+      "summary": "KV caches are one of the most critical techniques for efficient inference in LLMs in production.",
+      "source_name": "Sebastian Raschka (Ahead of AI 架构拆解)",
+      "published_at": "2025-06-17T02:55:34+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": "2026-08-01T09:26:57.104794+00:00"
+    },
+    {
+      "url": "https://magazine.sebastianraschka.com/p/coding-llms-from-the-ground-up",
+      "title": "Coding LLMs from the Ground Up: A Complete Course",
+      "summary": "Why build LLMs from scratch? It's probably the best and most efficient way to learn how LLMs really work. Plus, many readers have told me they had a lot of fun doing it.",
+      "source_name": "Sebastian Raschka (Ahead of AI 架构拆解)",
+      "published_at": "2025-05-10T03:03:17+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# ===== 虚拟环境 =====
+.venv/
+venv/
+env/
+
+# ===== 环境变量 / 密钥 =====
+.env
+.env.*
+!.env.example
+
+# ===== 测试 / 缓存 =====
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ===== IDE / OS =====
+.idea/
+.vscode/
+.DS_Store
+
+# 注意：data/history.json 与 artifacts/ 需要被 CI 提交回仓库，不忽略
+# 但邮件预览是本地调试产物（scripts/test_email.py 生成），不入库
+artifacts/_email_preview.html

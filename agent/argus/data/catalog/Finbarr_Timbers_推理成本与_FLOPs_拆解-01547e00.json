@@ -1,0 +1,186 @@
+{
+  "feed_url": "https://www.artfintel.com/feed",
+  "source_name": "Finbarr Timbers (推理成本与 FLOPs 拆解)",
+  "entries": [
+    {
+      "url": "https://www.artfintel.com/p/the-bitter-lesson",
+      "title": "The Bitter Lesson",
+      "summary": "Far too many people misunderstand the bitter lesson",
+      "source_name": "Finbarr Timbers (推理成本与 FLOPs 拆解)",
+      "published_at": "2025-06-26T07:28:07+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://www.artfintel.com/p/reinforcement-learning-and-general",
+      "title": "Reinforcement learning and general intelligence",
+      "summary": "Epsilon random is not enough",
+      "source_name": "Finbarr Timbers (推理成本与 FLOPs 拆解)",
+      "published_at": "2025-06-05T07:31:27+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://www.artfintel.com/p/how-to-hire-ml-engineersresearchers",
+      "title": "How to hire ML engineers/researchers",
+      "summary": "I&#8217;m going to assume that you&#8217;ve figured out how to find candidates which appear great on paper and your only problem is figuring out which of them to hire.",
+      "source_name": "Finbarr Timbers (推理成本与 FLOPs 拆解)",
+      "published_at": "2025-01-16T13:56:49+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://www.artfintel.com/p/papers-ive-read-this-week-vision",
+      "title": "Papers I've read this week: vision language models",
+      "summary": "They kept releasing VLMs, so I kept writing...",
+      "source_name": "Finbarr Timbers (推理成本与 FLOPs 拆解)",
+      "published_at": "2024-10-28T07:34:48+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://www.artfintel.com/p/papers-ive-read-this-week-713",
+      "title": "Papers I've read this week",
+      "summary": "This is a grab bag of papers.",
+      "source_name": "Finbarr Timbers (推理成本与 FLOPs 拆解)",
+      "published_at": "2024-07-09T16:41:34+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://www.artfintel.com/p/how-does-batching-work-on-modern",
+      "title": "How does batching work on modern GPUs?",
+      "summary": "The first and most important optimization you can do for any modern deep learning system, generally speaking, is to implement batching.",
+      "source_name": "Finbarr Timbers (推理成本与 FLOPs 拆解)",
+      "published_at": "2024-03-01T08:35:17+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://www.artfintel.com/p/where-do-llms-spend-their-flops",
+      "title": "Where do LLMs spend their FLOPS?",
+      "summary": "LLM theory, with a hint of empirical work",
+      "source_name": "Finbarr Timbers (推理成本与 FLOPs 拆解)",
+      "published_at": "2024-01-29T08:28:04+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://www.artfintel.com/p/the-evolution-of-the-llm-api-market-dcf",
+      "title": "The evolution of the LLM API market",
+      "summary": "Before I studied machine learning, I was an Econ grad student banging out OLS problem sets (I see the OLS equation&#8212; (X&#8217;X)^-1X&#8217;y&#8212; whenever I close my eyes, I derived it so many times).",
+      "source_name": "Finbarr Timbers (推理成本与 FLOPs 拆解)",
+      "published_at": "2023-12-13T07:15:08+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://www.artfintel.com/p/the-evolution-of-the-llm-api-market",
+      "title": "The evolution of the LLM API market",
+      "summary": "Note: if you&#8217;re coming to this post online, this is the same as the free post, I ran into issues opening this article up on Substack.",
+      "source_name": "Finbarr Timbers (推理成本与 FLOPs 拆解)",
+      "published_at": "2023-12-12T08:30:29+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://www.artfintel.com/p/transformer-inference-tricks",
+      "title": "Transformer inference tricks",
+      "summary": "How to make your model run faster than a greased pig",
+      "source_name": "Finbarr Timbers (推理成本与 FLOPs 拆解)",
+      "published_at": "2023-11-23T08:26:35+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://www.artfintel.com/p/why-do-llms-use-greedy-sampling",
+      "title": "Why do LLMs use greedy sampling?",
+      "summary": "\"Greedy sampling is the worst form of sampling, except all those other forms that have been tried from time to time.\" - Winston Churchill, if he worked in NLP.",
+      "source_name": "Finbarr Timbers (推理成本与 FLOPs 拆解)",
+      "published_at": "2023-10-17T07:37:14+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://www.artfintel.com/p/more-on-mixture-of-experts-models",
+      "title": "More on Mixture of Experts models",
+      "summary": "6 papers on different routing mechanisms",
+      "source_name": "Finbarr Timbers (推理成本与 FLOPs 拆解)",
+      "published_at": "2023-09-07T06:38:49+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://www.artfintel.com/p/papers-ive-read-this-week-mixture",
+      "title": "Papers I’ve read this week, Mixture of Experts edition",
+      "summary": "I read a bunch of papers about conditional routing models",
+      "source_name": "Finbarr Timbers (推理成本与 FLOPs 拆解)",
+      "published_at": "2023-08-04T08:12:06+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://www.artfintel.com/p/the-market-for-ai-companies",
+      "title": "The market for AI companies",
+      "summary": "After being laid low by a sick child turning into a sick family, I&#8217;ve got a bunch of articles in the queue, and I hope to have another one up by the end of June/early July, probably about conditionally routed language models.",
+      "source_name": "Finbarr Timbers (推理成本与 FLOPs 拆解)",
+      "published_at": "2023-06-18T10:44:51+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://www.artfintel.com/p/efficient-llm-inference",
+      "title": "Efficient LLM inference",
+      "summary": "On quantization, distillation, and efficiency",
+      "source_name": "Finbarr Timbers (推理成本与 FLOPs 拆解)",
+      "published_at": "2023-05-09T08:22:07+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://www.artfintel.com/p/papers-ive-read-this-week-image-generation",
+      "title": "Papers I’ve read this week: Image generation",
+      "summary": "A discussion of 4 seminal image generation papers",
+      "source_name": "Finbarr Timbers (推理成本与 FLOPs 拆解)",
+      "published_at": "2023-04-11T08:32:09+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://www.artfintel.com/p/five-years-of-progress-in-gpts",
+      "title": "Five years of progress in GPTs",
+      "summary": "A summary of the progression of the SOTA in language models",
+      "source_name": "Finbarr Timbers (推理成本与 FLOPs 拆解)",
+      "published_at": "2023-03-29T10:48:41+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://www.artfintel.com/p/how-is-llamacpp-possible",
+      "title": "How is LLaMa.cpp possible?",
+      "summary": "An exercise in applied inference arithmetic",
+      "source_name": "Finbarr Timbers (推理成本与 FLOPs 拆解)",
+      "published_at": "2023-03-16T09:10:17+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://www.artfintel.com/p/a-step-towards-self-improving-llms",
+      "title": "A step towards self-improving LLMs",
+      "summary": "Here, I outline a research agenda towards making LLMs self-improve, a key problem standing in the way between current technology and AGI.",
+      "source_name": "Finbarr Timbers (推理成本与 FLOPs 拆解)",
+      "published_at": "2023-03-07T08:32:20+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://www.artfintel.com/p/papers-ive-read-this-week",
+      "title": "Papers I've read this week",
+      "summary": "Hey folks!",
+      "source_name": "Finbarr Timbers (推理成本与 FLOPs 拆解)",
+      "published_at": "2023-03-05T08:26:10+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    }
+  ]
+}

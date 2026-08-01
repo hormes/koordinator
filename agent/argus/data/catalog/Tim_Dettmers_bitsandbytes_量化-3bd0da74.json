@@ -1,0 +1,96 @@
+{
+  "feed_url": "https://timdettmers.com/feed/",
+  "source_name": "Tim Dettmers (bitsandbytes/量化)",
+  "entries": [
+    {
+      "url": "https://timdettmers.com/2026/01/27/building-open-coding-agent-sera/",
+      "title": "My Journey Towards Coding Agents: Building SERA",
+      "summary": "If you look at how people cook coding agents today, they have an industrial kitchen: large-scale reinforcement learning systems with many components for efficiency spanning hundreds of GPUs, complex repository mixing, and large teams working on all angles to optimize the data pipeline for training. For the family of Open Coding Agents we released today [&#8230;] The post My Journey Towards Coding Agents: Building SERA appeared first on Tim Dettmers.",
+      "source_name": "Tim Dettmers (bitsandbytes/量化)",
+      "published_at": "2026-01-27T04:32:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://timdettmers.com/2026/01/13/use-agents-or-be-left-behind/",
+      "title": "Use Agents or Be Left Behind? A Personal Guide to Automating Your Own Work",
+      "summary": "If you are reading this, you probably feel the FOMO. Maybe you have seen the Twitter threads about coding agents completing entire features in minutes. Maybe a colleague mentioned they are &#8220;10x more productive&#8221; now &#8212; or “Influencers&#8221; saying AGI is here and you need to learn their particular thing now. Maybe you tried Claude [&#8230;] The post Use Agents or Be Left Behind? A Personal Guide to Automating Your Own Work appeared first on Tim Dettmers.",
+      "source_name": "Tim Dettmers (bitsandbytes/量化)",
+      "published_at": "2026-01-13T04:56:37+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://timdettmers.com/2025/12/10/why-agi-will-not-happen/",
+      "title": "Why AGI Will Not Happen",
+      "summary": "If you are reading this, you probably have strong opinions about AGI, superintelligence, and the future of AI. Maybe you believe we are on the cusp of a transformative breakthrough. Maybe you are skeptical. This blog post is for those who want to think more carefully about these claims and examine them from a perspective [&#8230;] The post Why AGI Will Not Happen appeared first on Tim Dettmers.",
+      "source_name": "Tim Dettmers (bitsandbytes/量化)",
+      "published_at": "2025-12-10T07:05:30+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://timdettmers.com/2023/01/30/which-gpu-for-deep-learning/",
+      "title": "Which GPU(s) to Get for Deep Learning: My Experience and Advice for Using GPUs in Deep Learning",
+      "summary": "Making the right choice when it comes to buying a GPU is critical. So how do you select the GPU which is right for you? This blog post will delve into that question and will lend you advice which will help you to make choice that is right for you. The post Which GPU(s) to Get for Deep Learning: My Experience and Advice for Using GPUs in Deep Learning appeared first on Tim Dettmers.",
+      "source_name": "Tim Dettmers (bitsandbytes/量化)",
+      "published_at": "2023-01-30T07:50:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://timdettmers.com/2022/08/17/llm-int8-and-emergent-features/",
+      "title": "LLM.int8() and Emergent Features",
+      "summary": "When I attended NAACL, I wanted to do a little test. I had two pitches for my LLM.int8() paper. One pitch is about how I use advanced quantization methods to achieve no performance degradation transformer inference at scale that makes large models more accessible. The other pitch talks about emergent outliers in transformers and how [&#8230;] The post LLM.int8() and Emergent Features appeared first on Tim Dettmers.",
+      "source_name": "Tim Dettmers (bitsandbytes/量化)",
+      "published_at": "2022-08-17T04:51:19+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://timdettmers.com/2022/03/13/how-to-choose-your-grad-school/",
+      "title": "How to Choose Your Grad School",
+      "summary": "If you are reading this, then you probably finished the long and arduous journey to grad school. You emerged victoriously, and this success is well-deserved. But which school should you choose? How to make a right choice if all schools look great in their own way? This blog post is centered around these questions. It [&#8230;] The post How to Choose Your Grad School appeared first on Tim Dettmers.",
+      "source_name": "Tim Dettmers (bitsandbytes/量化)",
+      "published_at": "2022-03-13T14:43:57+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://timdettmers.com/2019/09/03/creativity-in-academia/",
+      "title": "On Creativity in Academia",
+      "summary": "I recently had a discussion about creativity with a colleague. We were discussing music and how creative many bands and groups are. At the end of our conversation, my friend told me, half-sarcastic-half-serious, how much more creative the people in the music industry are than him and that he just cannot find good ideas in [&#8230;] The post On Creativity in Academia appeared first on Tim Dettmers.",
+      "source_name": "Tim Dettmers (bitsandbytes/量化)",
+      "published_at": "2019-09-03T04:05:19+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://timdettmers.com/2019/07/11/sparse-networks-from-scratch/",
+      "title": "Sparse Networks from Scratch: Faster Training without Losing Performance",
+      "summary": "This blog post is about my work with Luke Zettlemoyer on fast training of neural networks which we keep sparse throughout training. We show that by developing an algorithm, sparse momentum, we can initialize a neural network with sparse random weights and train it to dense performance levels — all while doing just a single training run. Furthermore, If we use optimized sparse convolution algorithms, we can speed up training between 3.5x for VGG to 12x for Wide Residual Networks.",
+      "source_name": "Tim Dettmers (bitsandbytes/量化)",
+      "published_at": "2019-07-11T05:07:26+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://timdettmers.com/2018/12/16/deep-learning-hardware-guide/",
+      "title": "A Full Hardware Guide to Deep Learning",
+      "summary": "Here I will guide you step by step through the hardware you will need for a cheap high performance system for deep learning. The post A Full Hardware Guide to Deep Learning appeared first on Tim Dettmers.",
+      "source_name": "Tim Dettmers (bitsandbytes/量化)",
+      "published_at": "2018-12-16T10:25:41+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://timdettmers.com/2018/11/26/phd-applications/",
+      "title": "Machine Learning PhD Applications — Everything You Need to Know",
+      "summary": "I studied in depth how to be successful in my PhD applications and it paid off: I got admitted to Stanford, University of Washington, UCL, CMU, and NYU. This blog post is a mish-mash of how to proceed in your PhD applications from A to Z. It discusses what is important and what is not. [&#8230;] The post Machine Learning PhD Applications — Everything You Need to Know appeared first on Tim Dettmers.",
+      "source_name": "Tim Dettmers (bitsandbytes/量化)",
+      "published_at": "2018-11-26T11:13:57+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "feed_url": "https://tridao.me/feed.xml",
+  "source_name": "Tri Dao (FlashAttention 作者)",
+  "entries": [
+    {
+      "url": "https://tridao.me/blog/2026/replayssm/",
+      "title": "ReplaySSM: Cache SSM Inputs, Not State",
+      "summary": "",
+      "source_name": "Tri Dao (FlashAttention 作者)",
+      "published_at": "2026-06-14T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://tridao.me/blog/2026/sonicmoe-blackwell/",
+      "title": "SonicMoE: A Hardware-Efficient and Software-Extensible Blueprint for Fine-Grained MoEs",
+      "summary": "",
+      "source_name": "Tri Dao (FlashAttention 作者)",
+      "published_at": "2026-04-21T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://tridao.me/blog/2026/gram-newton-schulz/",
+      "title": "Gram Newton-Schulz: A Fast, Hardware-Aware Newton-Schulz Algorithm for Muon",
+      "summary": "",
+      "source_name": "Tri Dao (FlashAttention 作者)",
+      "published_at": "2026-03-29T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://tridao.me/blog/2026/mamba3-part1/",
+      "title": "Mamba-3 Part 1",
+      "summary": "This series is cross-posted at GoombaLab",
+      "source_name": "Tri Dao (FlashAttention 作者)",
+      "published_at": "2026-03-15T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://tridao.me/blog/2026/mamba3-part2/",
+      "title": "Mamba-3 Part 2 - Methodological Deep Dive",
+      "summary": "This series is cross-posted at GoombaLab",
+      "source_name": "Tri Dao (FlashAttention 作者)",
+      "published_at": "2026-03-15T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://tridao.me/blog/2026/flash4/",
+      "title": "FlashAttention-4: Algorithm and Kernel Pipelining Co-Design for Asymmetric Hardware Scaling",
+      "summary": "[Paper] [Code]",
+      "source_name": "Tri Dao (FlashAttention 作者)",
+      "published_at": "2026-03-04T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://tridao.me/blog/2024/flash3/",
+      "title": "FlashAttention-3: Fast and Accurate Attention with Asynchrony and Low-precision",
+      "summary": "[Paper] [Code]",
+      "source_name": "Tri Dao (FlashAttention 作者)",
+      "published_at": "2024-07-10T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://tridao.me/blog/2024/mamba2-part1-model/",
+      "title": "State Space Duality (Mamba-2) Part I - The Model",
+      "summary": "",
+      "source_name": "Tri Dao (FlashAttention 作者)",
+      "published_at": "2024-05-30T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://tridao.me/blog/2024/mamba2-part2-theory/",
+      "title": "State Space Duality (Mamba-2) Part II - The Theory",
+      "summary": "Part I - The Model Part II - The Theory Part III - The Algorithm Part IV - The Systems",
+      "source_name": "Tri Dao (FlashAttention 作者)",
+      "published_at": "2024-05-30T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://tridao.me/blog/2024/mamba2-part3-algorithm/",
+      "title": "State Space Duality (Mamba-2) Part III - The Algorithm",
+      "summary": "Part I - The Model Part II - The Theory Part III - The Algorithm Part IV - The Systems",
+      "source_name": "Tri Dao (FlashAttention 作者)",
+      "published_at": "2024-05-30T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    }
+  ]
+}

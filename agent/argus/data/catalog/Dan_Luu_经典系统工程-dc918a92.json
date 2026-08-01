@@ -1,0 +1,1158 @@
+{
+  "feed_url": "https://danluu.com/atom.xml",
+  "source_name": "Dan Luu (经典系统工程)",
+  "entries": [
+    {
+      "url": "https://danluu.com/exercise-7/",
+      "title": "Exercises in benchmarking and evals, part 7: DeepSWE, Senior SWE-Bench, napkin math, and winter tires",
+      "summary": "This is part of a series of exercises on benchmarking, evals, and experimental design (1, 2, 3, 4, 5, 6)1. We're going to look at three questions, which are presented before the answers to give you time to think about the questions before seeing the answers. 29. A friend of mine is reviewing performance orders of magnitude to prep for computer performance interviews and found that https://github.com/sirupsen/napkin-math (5.4k stars) was the top hit.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2026-07-22T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/ai-coding/",
+      "title": "Agentic test processes, LLM benchmarks, and other notes on agentic coding from Galapagos Island",
+      "summary": "I've been using AI fairly heavily since last November and the whole thing is a funny experience. An agent will do something that, if a human did it, you'd immediately fire them. My reaction, of course, is to act as if this is great and spin up a thousand agents so they can do even more of that. Mid-last year, I had GPT (maybe 5.0 or 5.1) try to find the source of a bug.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2026-07-02T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/ballmer/",
+      "title": "Steve Ballmer was an underrated CEO",
+      "summary": "There's a common narrative that Microsoft was moribund under Steve Ballmer and then later saved by the miraculous leadership of Satya Nadella. This is the dominant narrative in every online discussion about the topic I've seen and it's a commonly expressed belief &quot;in real life&quot; as well. While I don't have anything negative to say about Nadella's leadership in this post, this narrative underrates Ballmer's role in Microsoft's success.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2024-10-27T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/codenames/",
+      "title": "How good can you be at Codenames without knowing any words?",
+      "summary": "About eight years ago, I was playing a game of Codenames where the game state was such that our team would almost certainly lose if we didn't correctly guess all of our remaining words on our turn. From the given clue, we were unable to do this. Although the game is meant to be a word guessing game based on word clues, a teammate suggested that, based on the physical layout of the words that had been selected, most of the possibilities we were considering would result in patterns that were &quot;too weird&quot;",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2024-08-10T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/ai-bias/",
+      "title": "A discussion of discussions on AI bias",
+      "summary": "There've been regular viral stories about ML/AI bias with LLMs and generative AI for the past couple years. One thing I find interesting about discussions of bias is how different the reaction is in the LLM and generative AI case when compared to &quot;classical&quot; bugs in cases where there's a clear bug. In particular, if you look at forums or other discussions with lay people, people frequently deny that a model which produces output that's sort of the opposite of what the user asked for is even a bug.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2024-06-15T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/ftc-google-antitrust/",
+      "title": "What the FTC got wrong in the Google antitrust investigation",
+      "summary": "From 2011-2012, the FTC investigated the possibility of pursuing antitrust action against Google. The FTC decided to close the investigation and not much was publicly known about what happened until Politico released 312 pages of internal FTC memos that from the investigation a decade later. As someone who works in tech, on reading the memos, the most striking thing is how one side, the side that argued to close the investigation, repeatedly displays a lack of basic understanding of tech industry and the memos from directors and other higher-ups don't acknowledge that this at all.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2024-05-25T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/slow-device/",
+      "title": "How web bloat impacts users with slow devices",
+      "summary": "In 2017, we looked at how web bloat affects users with slow connections. Even in the U.S., many users didn't have broadband speeds, making much of the web difficult to use. It's still the case that many users don't have broadband speeds, both inside and outside of the U.S.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2024-03-15T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/diseconomies-scale/",
+      "title": "Diseconomies of scale in fraud, spam, support, and moderation",
+      "summary": "If I ask myself a question like &quot;I'd like to buy an SD card; who do I trust to sell me a real SD card and not some fake, Amazon or my local Best Buy?&quot;, of course the answer is that I trust my local Best Buy1 more than Amazon, which is notorious for selling counterfeit SD cards. And if I ask who do I trust more, my local reputable electronics shop (Memory Express, B&amp;H Photo, etc.), I trust my local reputable electronics shop more.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2024-02-17T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/impossible-agree/",
+      "title": "Why it's impossible to agree on what's allowed",
+      "summary": "On large platforms, it's impossible to have policies on things like moderation, spam, fraud, and sexual content that people agree on. David Turner made a simple game to illustrate how difficult this is even in a trivial case, No Vehicles in the Park. If you haven't played it yet, I recommend playing it now before continuing to read this document. The idea behind the site is that it's very difficult to get people to agree on what moderation rules should apply to a platform.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2024-02-06T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/cruise-report/",
+      "title": "Notes on Cruise's pedestrian accident",
+      "summary": "This is a set of notes on the Quinn Emanuel report on Cruise's handling of the 2023-10-02 accident where a Cruise autonomous vehicle (AV) hit a pedestrian, stopped, and then started moving again with the pedestrian stuck under the bottom of the AV, dragging the pedestrian 20 feet.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2024-01-28T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/why-video/",
+      "title": "Why do people post on [bad platform] instead of [good platform]?",
+      "summary": "There's a class of comment you often see when someone makes a popular thread on Mastodon/Twitter/Threads/etc., that you also see on videos that's basically &quot;Why make a Twitter thread? This would be better as a blog post&quot; or &quot;Why make a video? This would be better as a blog post&quot;. But, these comments are often stronger in form, such as: I can't read those tweets that span pages because the users puts 5 words in each reply. I find common internet completely stupid: Twitter, tiktok, Instagram, etc.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2024-01-24T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/seo-spam/",
+      "title": "How bad are search results? Let's compare Google, Bing, Marginalia, Kagi, Mwmbl, and ChatGPT",
+      "summary": "In The birth &amp; death of search engine optimization, Xe suggests Here's a fun experiment to try. Take an open source project such as yt-dlp and try to find it from a very generic term like &quot;youtube downloader&quot;. You won't be able to find it because of all of the content farms that try to rank at the top for that term. Even though yt-dlp is probably actually what you want for a tool to download video from YouTube.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2023-12-29T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/elon-dave-chappelle/",
+      "title": "Transcript of Elon Musk on stage with Dave Chapelle",
+      "summary": "This is a transcription of videos Elon Musk's appearance on stage with Dave Chapelle using OpenAI's Whisper model with some manual error corrections and annotations for crowd noise. As with the Exhibit H Twitter text message release, there are a lot of articles that quote bits of this, but the articles generally missing a lot of what happened and often paint a misleading picture of happened and the entire thing is short enough that you might as well watch or read it instead of reading someone's misleading summary.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2022-12-10T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/elon-twitter-texts/",
+      "title": "Chat log exhibits from Twitter v. Musk case",
+      "summary": "This is a scan/OCR of Exhibits H and J from the Twitter v. Musk case, with some of the conversations de-interleaved and of course converted from a fuzzy scan to text to make for easier reading. I did this so that I could easily read this and, after reading it, I've found that most accountings of what was said are, in one way or another, fairly misleading.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2022-09-30T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/futurist-predictions/",
+      "title": "Futurist prediction methods and accuracy",
+      "summary": "I've been reading a lot of predictions from people who are looking to understand what problems humanity will face 10-50 years out (and sometimes longer) in order to work in areas that will be instrumental for the future and wondering how accurate these predictions of the future are. The timeframe of predictions that are so far out means that only a tiny fraction of people making those kinds of predictions today have a track record so, if we want to evaluate which predictions are plausible, we need to look at something other than track record.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2022-09-11T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/simple-architectures/",
+      "title": "In defense of simple architectures",
+      "summary": "Wave is a $1.7B company with 70 engineers1 whose product is a CRUD app that adds and subtracts numbers. In keeping with this, our architecture is a standard CRUD app architecture, a Python monolith on top of Postgres. Starting with a simple architecture and solving problems in simple ways where possible has allowed us to scale to this size while engineers mostly focus on work that delivers value to users. Stackoverflow scaled up a monolith to good effect (2013 architecture / 2016 architecture), eventually getting acquired for $1.8B.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2022-04-05T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/nothing-works/",
+      "title": "Why is it so hard to buy things that work well?",
+      "summary": "There's a cocktail party version of the efficient markets hypothesis I frequently hear that's basically, &quot;markets enforce efficiency, so it's not possible that a company can have some major inefficiency and survive&quot;. We've previously discussed Marc Andreessen's quote that tech hiring can't be inefficient here and here: Let's launch right into it. I think the critique that Silicon Valley companies are deliberately, systematically discriminatory is incorrect, and there are two reasons to believe that that's the case.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2022-03-13T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/talent/",
+      "title": "Misidentifying talent",
+      "summary": "[Click to collapse / expand section on sports] Here are some notes from talent scouts: Recruit A: ... will be a real specimen with chance to have a Dave Parker body. Facially looks like Leon Wagner. Good body flexibility. Very large hands. Recruit B: Outstanding physical specimen – big athletic frame with broad shoulders and long, solid arms and leg. Good bounce in his step and above avg body control. Good strong face. Recruit C: Hi butt, longish arms &amp;",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2022-02-20T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/cache-incidents/",
+      "title": "A decade of major cache incidents at Twitter",
+      "summary": "This was co-authored with Yao Yue This is a collection of information on severe (SEV-0 or SEV-1, the most severe incident classifications) incidents at Twitter that were at least partially attributed to cache from the time Twitter started using its current incident tracking JIRA (2012) to date (2022), with one bonus incident from before 2012. Not including the bonus incident, there were 6 SEV-0s and 6 SEV-1s that were at least partially attributed to cache in the incident tracker, along with 38 less severe incidents that aren't discussed in this post.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2022-02-01T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/cocktail-ideas/",
+      "title": "Cocktail party ideas",
+      "summary": "You don't have to be at a party to see this phenomenon in action, but there's a curious thing I regularly see at parties in social circles where people value intelligence and cleverness without similarly valuing on-the-ground knowledge or intellectual rigor. People often discuss the standard trendy topics (some recent ones I've observed at multiple parties are how to build a competitor to Google search and how to solve the problem of high transit construction costs) and explain why people working in the field today are doing it wrong and then explain how they would do it instead.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2022-02-01T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/cgroup-throttling/",
+      "title": "The container throttling problem",
+      "summary": "This is an excerpt from an internal document David Mackey and I co-authored in April 2019. The document is excerpted since much of the original doc was about comparing possible approaches to increasing efficency at Twitter, which is mostly information that's meaningless outside of Twitter without a large amount of additional explanation/context.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2021-12-17T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/writing-non-advice/",
+      "title": "Some thoughts on writing",
+      "summary": "I see a lot of essays framed as writing advice which are actually thinly veiled descriptions of how someone writes that basically say &quot;you should write how I write&quot;, e.g., people who write short posts say that you should write short posts. As with technical topics, I think a lot of different things can work and what's really important is that you find a style that's suitable to you and the context you operate in. Copying what's worked for someone else is unlikely to work for you, making &quot;write how I write&quot;",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2021-12-12T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/latency-pitfalls/",
+      "title": "Some latency measurement pitfalls",
+      "summary": "This is a pseudo-transcript (actual words modified to be more readable than a 100% faithful transcription) of a short lightning talk I did at Twitter a year or two ago, on pitfalls of how we use latency metrics (with the actual service names anonymized per a comms request). Since this presentation, significant progress has been made on this on the infra side, so the situation is much improved over what was presented, but I think this is still relevant since, from talking to folks at peer companies, many folks are facing similar issues.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2021-12-05T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/corrections/",
+      "title": "Major errors on this blog (and their corrections)",
+      "summary": "Here's a list of errors on this blog that I think were fairly serious. While what I think of as serious is, of course, subjective, I don't think there's any reasonable way to avoid that because, e.g., I make a huge number of typos, so many that the majority of acknowledgements on many posts are for people who e-mailed or DM'ed me typo fixes. A list that included everything, including typos would both be uninteresting for other people to read as well as high overhead for me, which is why I've drawn the line somewhere.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2021-11-21T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/people-matter/",
+      "title": "Individuals matter",
+      "summary": "One of the most common mistakes I see people make when looking at data is incorrectly using an overly simplified model. A specific variant of this that has derailed the majority of work roadmaps I've looked at is treating people as interchangeable, as if it doesn't matter who is doing what, as if individuals don't matter. Individuals matter.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2021-11-14T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/culture/",
+      "title": "Culture matters",
+      "summary": "Three major tools that companies have to influence behavior are incentives, process, and culture. People often mean different things when talking about these, so I'll provide an example of each so we're on the same page (if you think that I should be using a different word for the concept, feel free to mentally substitute that word).",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2021-11-07T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/look-stupid/",
+      "title": "Willingness to look stupid",
+      "summary": "People frequently1 think that I'm very stupid. I don't find this surprising, since I don't mind if other people think I'm stupid, which means that I don't adjust my behavior to avoid seeming stupid, which results in people thinking that I'm stupid. Although there are some downsides to people thinking that I'm stupid, e.g., failing interviews where the interviewer very clearly thought I was stupid, I think that, overall, the upsides of being willing to look stupid have greatly outweighed the downsides.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2021-10-20T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/learn-what/",
+      "title": "What to learn",
+      "summary": "It's common to see people advocate for learning skills that they have or using processes that they use. For example, Steve Yegge has a set of blog posts where he recommends reading compiler books and learning about compilers. His reasoning is basically that, if you understand compilers, you'll see compiler problems everywhere and will recognize all of the cases where people are solving a compiler problem without using compiler knowledge.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2021-10-17T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/productivity-velocity/",
+      "title": "Some reasons to work on productivity and velocity",
+      "summary": "A common topic of discussion among my close friends is where the bottlenecks are in our productivity and how we can execute more quickly. This is very different from what I see in my extended social circles, where people commonly say that velocity doesn't matter. In online discussions about this, I frequently see people go a step further and assign moral valence to this, saying that it is actually bad to try to increase velocity or be more productive or work hard (see appendix for more examples).",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2021-10-14T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/in-house/",
+      "title": "The value of in-house expertise",
+      "summary": "An alternate title for this post might be, &quot;Twitter has a kernel team!?&quot;. At this point, I've heard that surprised exclamation enough that I've lost count of the number times that's been said to me (I'd guess that it's more than ten but less than a hundred). If we look at trendy companies that are within a couple factors of two in size of Twitter (in terms of either market cap or number of engineers), they mostly don't have similar expertise, often as a result of path dependence — because they &quot;grew up&quot;",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2021-09-28T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/why-benchmark/",
+      "title": "Measurement, benchmarking, and data analysis are underrated",
+      "summary": "A question I get asked with some frequency is: why bother measuring X, why not build something instead? More bluntly, in a recent conversation with a newsletter author, his comment on some future measurement projects I wanted to do (in the same vein as other projects like keyboard vs. mouse, keyboard, terminal and end-to-end latency measurements), delivered with a smug look and a bit contempt in the tone, was &quot;so you just want to get to the top of Hacker News?&quot;",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2021-08-26T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/essential-complexity/",
+      "title": "Against essential and accidental complexity",
+      "summary": "In the classic 1986 essay, No Silver Bullet, Fred Brooks argued that there is, in some sense, not that much that can be done to improve programmer productivity. His line of reasoning is that programming tasks contain a core of essential/conceptual1 complexity that's fundamentally not amenable to attack by any potential advances in technology (such as languages or tooling). He then uses an Ahmdahl's law argument, saying that because 1/X of complexity is essential, it's impossible to ever get more than a factor of X improvement via technological improvements.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2020-12-28T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/car-safety/",
+      "title": "How do cars do in out-of-sample crash testing?",
+      "summary": "Any time you have a benchmark that gets taken seriously, some people will start gaming the benchmark. Some famous examples in computing are the CPU benchmark specfp and video game benchmarks. With specfp, Sun managed to increase its score on 179.art (a sub-benchmark of specfp) by 12x with a compiler tweak that essentially re-wrote the benchmark kernel, which increased the Sun UltraSPARC’s overall specfp score by 20%. At times, GPU vendors have added specialized benchmark-detecting code to their drivers that lowers image quality during benchmarking to produce higher benchmark scores.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2020-06-29T23:06:34+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/voyager-story/",
+      "title": "Finding the Story",
+      "summary": "This is an archive of an old pseudonymously written post from the 90s from someone whose former pseudonym seems to have disappeared from the internet. I see that Star Trek: Voyager has added a new character, a Borg. (From the photos, I also see that they're still breeding women for breast size in the 24th century.) What ticked me off was the producer's comment (I'm paraphrasing), &quot;The addition of Seven of Nine will give us limitless story possibilities.&quot; Uh-huh. Riiiiiight. Look, they did't recognize the stories they had.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2020-06-01T23:05:34+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/tracing-analytics/",
+      "title": "A simple way to get more value from tracing",
+      "summary": "A lot of people seem to think that distributed tracing isn't useful, or at least not without extreme effort that isn't worth it for companies smaller than FB. For example, here are a couple of public conversations that sound like a number of private conversations I've had. Sure, there's value somewhere, but it costs too much to unlock. I think this overestimates how much work it is to get a lot of value from tracing.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2020-05-30T23:06:34+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/metrics-analytics/",
+      "title": "A simple way to get more value from metrics",
+      "summary": "We spent one day1 building a system that immediately found a mid 7 figure optimization (which ended up shipping). In the first year, we shipped mid 8 figures per year worth of cost savings as a result. The key feature this system introduces is the ability to query metrics data across all hosts and all services and over any period of time (since inception), so we've called it LongTermMetrics (LTM) internally since I like boring, descriptive, names.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2020-05-29T23:06:34+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/corp-eng-blogs/",
+      "title": "How (some) good corporate engineering blogs are written",
+      "summary": "I've been comparing notes with people who run corporate engineering blogs and one thing that I think is curious is that it's pretty common for my personal blog to get more traffic than the entire corp eng blog for a company with a nine to ten figure valuation and it's not uncommon for my blog to get an order of magnitude more traffic. I think this is odd because tech companies in that class often have hundreds to thousands of employees.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2020-03-10T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/cli-complexity/",
+      "title": "The growth of command line options, 1979-Present",
+      "summary": "My hobby: opening up McIlroy’s UNIX philosophy on one monitor while reading manpages on the other. The first of McIlroy's dicta is often paraphrased as &quot;do one thing and do it well&quot;, which is shortened from &quot;Make each program do one thing well. To do a new job, build afresh rather than complicate old programs by adding new 'features.'&quot; McIlroy's example of this dictum is: Surprising to outsiders is the fact that UNIX compilers produce no listings: printing can be done better and more flexibly by a separate program.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2020-03-02T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/discontinuities/",
+      "title": "Suspicious discontinuities",
+      "summary": "If you read any personal finance forums late last year, there's a decent chance you ran across a question from someone who was desperately trying to lose money before the end of the year. There are a number of ways someone could do this; one commonly suggested scheme was to buy put options that were expected to expire worthless, allowing the buyer to (probably) take a loss. One reason people were looking for ways to lose money was that, in the U.S., there's a hard income cutoff for a health insurance subsidy at $48,560 for individuals (higher for larger households;",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2020-02-17T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/p95-skill/",
+      "title": "95%-ile isn't that good",
+      "summary": "Reaching 95%-ile isn't very impressive because it's not that hard to do. I think this is one of my most ridiculable ideas. It doesn't help that, when stated nakedly, that sounds elitist. But I think it's just the opposite: most people can become (relatively) good at most things. Note that when I say 95%-ile, I mean 95%-ile among people who participate, not all people (for many activities, just doing it at all makes you 99%-ile or above across all people). I'm also not referring to 95%-ile among people who practice regularly.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2020-02-06T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/algorithms-interviews/",
+      "title": "Algorithms interviews: theory vs. practice",
+      "summary": "When I ask people at trendy big tech companies why algorithms quizzes are mandatory, the most common answer I get is something like &quot;we have so much scale, we can't afford to have someone accidentally write an O(n^2) algorithm and bring the site down&quot;1. One thing I find funny about this is, even though a decent fraction of the value I've provided for companies has been solving phone-screen level algorithms problems on the job, I can't pass algorithms interviews! When I say that, people often think I mean that I fail half my interviews or something.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2020-01-04T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/deconstruct-files/",
+      "title": "Files are fraught with peril",
+      "summary": "This is a psuedo-transcript for a talk given at Deconstruct 2019. To make this accessible for people on slow connections as well as people using screen readers, the slides have been replaced by in-line text (the talk has ~120 slides; at an average of 20 kB per slide, that's 2.4 MB. If you think that's trivial, consider that half of Americans still aren't on broadband and the situation is much worse in developing countries. Let's talk about files! Most developers seem to think that files are easy.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2019-07-11T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/overwatch-gender/",
+      "title": "Randomized trial on gender in Overwatch",
+      "summary": "A recurring discussion in Overwatch (as well as other online games) is whether or not women are treated differently from men. If you do a quick search, you can find hundreds of discussions about this, some of which have well over a thousand comments. These discussions tend to go the same way and involve the same debate every time, with the same points being made on both sides. Just for example, these three threads on reddit that spun out of a single post that have a total of 10.4k comments.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2019-02-18T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/fsyncgate/",
+      "title": "Fsyncgate: errors on fsync are unrecovarable",
+      "summary": "This is an archive of the original &quot;fsyncgate&quot; email thread. This is posted here because I wanted to have a link that would fit on a slide for a talk on file safety with a mobile-friendly non-bloated format. From:Craig Ringer &lt;craig(at)2ndquadrant(dot)com&gt; Subject:Re: PostgreSQL's handling of fsync() errors is unsafe and risks data loss at least on XFS Date:2018-03-28 02:23:46 Hi all Some time ago I ran into an issue where a user encountered data corruption after a storage error.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2018-03-27T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/input-lag/",
+      "title": "Computer latency: 1977-2017",
+      "summary": "I've had this nagging feeling that the computers I use today feel slower than the computers I used as a kid. As a rule, I don’t trust this kind of feeling because human perception has been shown to be unreliable in empirical studies, so I carried around a high-speed camera and measured the response latency of devices I’ve run into in the past few months.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2017-12-23T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/bad-decisions/",
+      "title": "How good are decisions? Evaluating decision quality in domains where evaluation is easy",
+      "summary": "A statement I commonly hear in tech-utopian circles is that some seeming inefficiency can’t actually be inefficient because the market is efficient and inefficiencies will quickly be eliminated. A contentious example of this is the claim that companies can’t be discriminating because the market is too competitive to tolerate discrimination. A less contentious example is that when you see a big company doing something that seems bizarrely inefficient, maybe it’s not inefficient and you just lack the information necessary to understand why the decision was efficient.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2017-11-20T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/android-updates/",
+      "title": "How out of date are Android devices?",
+      "summary": "It's common knowledge that Android device tend to be more out of date than iOS devices, but what does this actually mean? Let’s look at android marketshare data to see how old devices in the wild are. The x axis of the plot below is date, and the y axis is Android marketshare. The share of all devices sums to 100% (with some artifacts because the public data Google provides is low precision).",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2017-11-11T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/ui-compatibility/",
+      "title": "UI backwards compatibility",
+      "summary": "About once a month, an app that I regularly use will change its UI in a way that breaks muscle memory, basically tricking the user into doing things they don’t want. Zulip In recent memory, Zulip (a slack competitor) changed its newline behavior so that ctrl + enter sends a message instead of inserting a new line. After this change, I sent a number of half-baked messages and it seemed like some other people did too.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2017-11-08T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/filesystem-errors/",
+      "title": "Filesystem error handling",
+      "summary": "We’re going to reproduce some results from papers on filesystem robustness that were written up roughly a decade ago: Prabhakaran et al. SOSP 05 paper, which injected errors below the filesystem and Gunawi et al. FAST 08, which looked at how often filesystems failed to check return codes of functions that can return errors. Prabhakaran et al. injected errors at the block device level (just underneath the filesystem) and found that ext3, resierfs, ntfs, and jfs mostly handled read errors reasonbly but ext3, ntfs, and jfs mostly ignored write errors.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2017-10-22T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/keyboard-latency/",
+      "title": "Keyboard latency",
+      "summary": "If you look at “gaming&quot; keyboards, a lot of them sell for $100 or more on the promise that they’re fast.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2017-10-15T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/branch-prediction/",
+      "title": "Branch prediction",
+      "summary": "This is a pseudo-transcript for a talk on branch prediction given at Two Sigma on 8/22/2017 to kick off &quot;localhost&quot;, a talk series organized by RC. How many of you use branches in your code? Could you please raise your hand if you use if statements or pattern matching?",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2017-08-22T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/sattolo/",
+      "title": "Sattolo's algorithm",
+      "summary": "I recently had a problem where part of the solution was to do a series of pointer accesses that would walk around a chunk of memory in pseudo-random order. Sattolo's algorithm provides a solution to this because it produces a permutation of a list with exactly one cycle, which guarantees that we will reach every element of the list even though we're traversing it in random order.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2017-08-08T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/term-latency/",
+      "title": "Terminal latency",
+      "summary": "There’s a great MSR demo from 2012 that shows the effect of latency on the experience of using a tablet. If you don’t want to watch the three minute video, they basically created a device which could simulate arbitrary latencies down to a fraction of a millisecond. At 100ms (1/10th of a second), which is typical of consumer tablets, the experience is terrible. At 10ms (1/100th of a second), the latency is noticeable, but the experience is ok, and at &lt; 1ms the experience is great, as good as pen and paper.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2017-07-17T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/keyboard-v-mouse/",
+      "title": "The widely cited studies on mouse vs. keyboard efficiency are completely bogus",
+      "summary": "Which is faster, keyboard or mouse? A large number of programmers believe that the keyboard is faster for all (programming-related) tasks. However, there are a few widely cited webpages on AskTog which claim that Apple studies show that using the mouse is faster than using the keyboard for everything and that people who think that using the keyboard is faster are just deluding themselves. This might sound extreme, but, just for example, one page says that the author has “never seen [the keyboard] outperform the mouse”.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2017-06-12T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/startup-options/",
+      "title": "Startup options v. cash",
+      "summary": "I often talk to startups that claim that their compensation package has a higher expected value than the equivalent package at a place like Facebook, Google, Twitter, or Snapchat. One thing I don’t understand about this claim is, if the claim is true, why shouldn’t the startup go to an investor, sell their options for what they claim their options to be worth, and then pay me in cash? The non-obvious value of options combined with their volatility is a barrier for recruiting. Additionally, given my risk function and the risk function of VCs, this appears to be a better deal for everyone.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2017-06-06T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/web-bloat/",
+      "title": "How web bloat impacts users with slow connections",
+      "summary": "A couple years ago, I took a road trip from Wisconsin to Washington and mostly stayed in rural hotels on the way. I expected the internet in rural areas too sparse to have cable internet to be slow, but I was still surprised that a large fraction of the web was inaccessible. Some blogs with lightweight styling were readable, as were pages by academics who hadn’t updated the styling on their website since 1995. But very few commercial websites were usable (other than Google).",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2017-02-07T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/hn-comments/",
+      "title": "HN: the good parts",
+      "summary": "HN comments are terrible. On any topic I’m informed about, the vast majority of comments are pretty clearly wrong. Most of the time, there are zero comments from people who know anything about the topic and the top comment is reasonable sounding but totally incorrect. Additionally, many comments are gratuitously mean. You'll often hear mean comments backed up with something like &quot;this is better than the other possibility, where everyone just pats each other on the back with comments like 'this is great'&quot;, as if being an asshole is some sort of talisman against empty platitudes.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2016-10-22T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/programming-books/",
+      "title": "Programming book recommendations and anti-recommendations",
+      "summary": "There are a lot of “12 CS books every programmer must read” lists floating around out there. That's nonsense. The field is too broad for almost any topic to be required reading for all programmers, and even if a topic is that important, people's learning preferences differ too much for any book on that topic to be the best book on the topic for all people.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2016-10-16T00:06:34+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/hiring-lemons/",
+      "title": "Hiring and the market for lemons",
+      "summary": "Joel Spolsky has a classic blog post on &quot;Finding Great Developers&quot; where he popularized the meme that great developers are impossible to find, a corollary of which is that if you can find someone, they're not great. Joel writes, The great software developers, indeed, the best people in every field, are quite simply never on the market. The average great software developer will apply for, total, maybe, four jobs in their entire career. ...",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2016-10-09T01:44:14+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/sounds-easy/",
+      "title": "I could do that in a weekend!",
+      "summary": "I can't think of a single large software company that doesn't regularly draw internet comments of the form “What do all the employees do? I could build their product myself.” Benjamin Pollack and Jeff Atwood called out people who do that with Stack Overflow. But Stack Overflow is relatively obviously lean, so the general response is something like “oh, sure maybe Stack Overflow is lean, but FooCorp must really be bloated”. And since most people have relatively little visibility into FooCorp, for any given value of FooCorp, that sounds like a plausible statement.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2016-10-03T00:14:27+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/bimodal-compensation/",
+      "title": "Is dev compensation bimodal?",
+      "summary": "Developer compensation has skyrocketed since the demise of the Google et al. wage-suppressing no-hire agreement, to the point where compensation rivals and maybe even exceeds compensation in traditionally remunerative fields like law, consulting, etc. In software, &quot;senior&quot; dev salary at a high-paying tech company is $350k/yr, where &quot;senior&quot; can mean &quot;someone three years of out school&quot; and it's not uncommon for someone who's considered a high performing engineer to make seven figures.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2016-09-26T22:33:26+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/learning-to-program/",
+      "title": "How I learned to program",
+      "summary": "Tavish Armstrong has a great document where he describes how and when he learned the programming skills he has. I like this idea because I've found that the paths that people take to get into programming are much more varied than stereotypes give credit for, and I think it's useful to see that there are many possible paths into programming. Personally, I spent a decade working as an electrical engineer before taking a programming job. When I talk to people about this, they often want to take away a smooth narrative of my history.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2016-09-12T00:41:26+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/concurrency-bugs/",
+      "title": "Notes on concurrency bugs",
+      "summary": "Do concurrency bugs matter? From the literature, we know that most reported bugs in distributed systems have really simple causes and can be caught by trivial tests, even when we only look at bugs that cause really bad failures, like loss of a cluster or data corruption. The filesystem literature echos this result -- a simple checker that looks for totally unimplemented error handling can find hundreds of serious data corruption bugs. Most bugs are simple, at least if you measure by bug count. But if you measure by debugging time, the story is a bit different.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2016-08-04T19:32:26+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/programming-blogs/",
+      "title": "Some programming blogs to consider reading",
+      "summary": "This is one of those “N technical things every programmer must read” lists, except that “programmer” is way too broad a term and the styles of writing people find helpful for them are too different for any such list to contain a non-zero number of items (if you want the entire list to be helpful to everyone). So here's a list of some things you might want to read, and why you might (or might not) want to read them. Aleksey Shipilev If you want to understand how the JVM really works, this is one of the best resources on the internet.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2016-04-17T23:06:34+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/google-sre-book/",
+      "title": "Google SRE book",
+      "summary": "The book starts with a story about a time Margaret Hamilton brought her young daughter with her to NASA, back in the days of the Apollo program. During a simulation mission, her daughter caused the mission to crash by pressing some keys that caused a prelaunch program to run during the simulated mission. Hamilton submitted a change request to add error checking code to prevent the error from happening again, but the request was rejected because the error case should never happen.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2016-04-11T00:00:58+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/programmer-moneyball/",
+      "title": "We only hire the trendiest",
+      "summary": "An acquaintance of mine, let’s call him Mike, is looking for work after getting laid off from a contract role at Microsoft, which has happened to a lot of people I know. Like me, Mike has 11 years in industry. Unlike me, he doesn't know a lot of folks at trendy companies, so I passed his resume around to some engineers I know at companies that are desperately hiring. My engineering friends thought Mike's resume was fine, but most recruiters rejected him in the resume screening phase.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2016-03-20T23:23:44+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/su3su2u1/hpmor/",
+      "title": "Harry Potter and the Methods of Rationality review by su3su2u1",
+      "summary": "These are archived from the now defunct su3su2u1 tumblr. Since there was some controversy over su3su2u1's identity, I'll note that I am not su3su2u1 and that hosting this material is neither an endorsement nor a sign of agreement. Harry Potter and the Methods of Rationality full review I opened up a bottle of delicious older-than-me scotch when Terry Pratchett died, and I’ve been enjoying it for much of this afternoon, so this will probably be a mess and cleaned up later. Out of 5 stars, I’d give HPMOR a 1.5.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2016-02-29T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/su3su2u1/physics/",
+      "title": "su3su2u1 physics tumblr archive",
+      "summary": "These are archived from the now defunct su3su2u1 tumblr. A Roundabout Approach to Quantum Mechanics This will be the first post in what I hope will be a series that outlines some ideas from quantum mechanics. I will try to keep it light, and not overly math filled- which means I’m not really teaching you physics. I’m teaching you some flavor of the physics.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2016-02-29T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/perf-tracing/",
+      "title": "Sampling v. tracing",
+      "summary": "Perf is probably the most widely used general purpose performance debugging tool on Linux. There are multiple contenders for the #2 spot, and, like perf, they're sampling profilers. Sampling profilers are great. They tend to be easy-to-use and low-overhead compared to most alternatives. However, there are large classes of performance problems sampling profilers can't debug effectively, and those problems are becoming more important. For example, consider a Google search query. Below, we have a diagram of how a query is carried out.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2016-01-23T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/cpu-bugs/",
+      "title": "We saw some really bad Intel CPU bugs in 2015 and we should expect to see more in the future",
+      "summary": "2015 was a pretty good year for Intel. Their quarterly earnings reports exceeded expectations every quarter. They continue to be the only game in town for the serious server market, which continues to grow exponentially; from the earnings reports of the two largest cloud vendors, we can see that AWS and Azure grew by 80% and 100%, respectively. That growth has effectively offset the damage Intel has seen from the continued decline of the desktop market.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2016-01-09T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/wat/",
+      "title": "Normalization of deviance",
+      "summary": "Have you ever mentioned something that seems totally normal to you only to be greeted by surprise? Happens to me all the time when I describe something everyone at work thinks is normal. For some reason, my conversation partner's face morphs from pleasant smile to rictus of horror. Here are a few representative examples. There's the company that is perhaps the nicest place I've ever worked, combining the best parts of Valve and Netflix. The people are amazing and you're given near total freedom to do whatever you want.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2015-12-28T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/startup-tradeoffs/",
+      "title": "Big companies v. startups",
+      "summary": "There's a meme that's been going around for a while now: you should join a startup because the money is better and the work is more technically interesting. Paul Graham says that the best way to make money is to &quot;start or join a startup&quot;, which has been &quot;a reliable way to get rich for hundreds of years&quot;, and that you can &quot;compress a career's worth of earnings into a few years&quot;. Michael Arrington says that you'll become a part of history. Joel Spolsky says that by joining a big company, you'll end up playing foosball and begging people to look at your code.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2015-12-16T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/file-consistency/",
+      "title": "Files are hard",
+      "summary": "I haven't used a desktop email client in years. None of them could handle the volume of email I get without at least occasionally corrupting my mailbox. Pine, Eudora, and outlook have all corrupted my inbox, forcing me to restore from backup. How is it that desktop mail clients are less reliable than gmail, even though my gmail account not only handles more email than I ever had on desktop clients, but also allows simultaneous access from multiple locations across the globe?",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2015-12-11T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/why-ecc/",
+      "title": "Why use ECC?",
+      "summary": "Jeff Atwood, perhaps the most widely read programming blogger, has a post that makes a case against using ECC memory. My read is that his major points are: Google didn't use ECC when they built their servers in 1999 Most RAM errors are hard errors and not soft errors RAM errors are rare because hardware has improved If ECC were actually important, it would be used everywhere and not just servers. Paying for optional stuff like this is &quot;awfully enterprisey&quot; Let's take a look at these arguments one by one: 1.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2015-11-26T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/butler-lampson-1999/",
+      "title": "What's worked in Computer Science: 1999 v. 2015",
+      "summary": "In 1999, Butler Lampson gave a talk about the past and future of “computer systems research”. Here are his opinions from 1999 on &quot;what worked&quot;. Yes Maybe No Virtual memory Parallelism Capabilities Address spaces RISC Fancy type systems Packet nets Garbage collection Functional programming Objects / subtypes Reuse Formal methods RDB and SQL Software engineering Transactions RPC Bitmaps and GUIs Distributed computing Web Security Algorithms Basically everything that was a Yes in 1999 is still important today.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2015-11-22T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/infinite-disk/",
+      "title": "Infinite disk",
+      "summary": "Hardware performance “obviously” affects software performance and affects how software is optimized. For example, the fact that caches are multiple orders of magnitude faster than RAM means that blocked array accesses give better performance than repeatedly striding through an array. Something that's occasionally overlooked is that hardware performance also has profound implications for system design and architecture.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2015-10-31T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/intel-cat/",
+      "title": "Why Intel added cache partitioning",
+      "summary": "Typical server utilization is between 10% and 50%. Google has demonstrated 90% utilization without impacting latency SLAs. Xkcd estimated that Google owns 2 million machines. If you estimate an amortized total cost of $4k per machine per year, that's $8 billion per year. With numbers like that, even small improvements have a large impact, and this isn't a small improvement. How is it possible to get 2x to 9x better utilization on the same hardware? The low end of those typical utilization numbers comes from having a service with variable demand and fixed machine allocations.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2015-10-03T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/limplock/",
+      "title": "Slowlock",
+      "summary": "Every once in awhile, you hear a story like “there was a case of a 1-Gbps NIC card on a machine that suddenly was transmitting only at 1 Kbps, which then caused a chain reaction upstream in such a way that the performance of the entire workload of a 100-node cluster was crawling at a snail's pace, effectively making the system unavailable for all practical purposes”. The stories are interesting and the postmortems are fun to read, but it's not really clear how vulnerable systems are to this kind of failure or how prevalent these failures are.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2015-09-29T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/yegge-predictions/",
+      "title": "Steve Yegge's prediction record",
+      "summary": "I try to avoid making predictions1. It's a no-win proposition: if you're right, hindsight bias makes it look like you're pointing out the obvious. And most predictions are wrong. Every once in a while when someone does a review of predictions from pundits, they're almost always wrong at least as much as you'd expect from random chance, and then hindsight bias makes each prediction look hilariously bad. But, occasionally, you run into someone who makes pretty solid non-obvious predictions. I was re-reading some of Steve Yegge's old stuff and it turns out that he's one of those people.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2015-08-30T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/postmortem-lessons/",
+      "title": "Reading postmortems",
+      "summary": "I love reading postmortems. They're educational, but unlike most educational docs, they tell an entertaining story. I've spent a decent chunk of time reading postmortems at both Google and Microsoft. I haven't done any kind of formal analysis on the most common causes of bad failures (yet), but there are a handful of postmortem patterns that I keep seeing over and over again. Error Handling Proper error handling code is hard. Bugs in error handling code are a major cause of bad problems.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2015-08-19T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/slashdot-sourceforge/",
+      "title": "Slashdot and Sourceforge",
+      "summary": "If you've followed any tech news aggregator in the past week (the week of the 24th of May, 2015), you've probably seen the story about how SourceForge is taking over admin accounts for existing projects and injecting adware in installers for packages like GIMP. For anyone not following the story, SourceForge has a long history of adware laden installers, but they used to be opt-in. It appears that the process is now mandatory for many projects.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2015-05-30T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/googlebot-monopoly/",
+      "title": "The googlebot monopoly",
+      "summary": "TIL that Bell Labs and a whole lot of other websites block archive.org, not to mention most search engines. Turns out I have a broken website link in a GitHub repo, caused by the deletion of an old webpage.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2015-05-26T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/boring-languages/",
+      "title": "A defense of boring languages",
+      "summary": "Boring languages are underrated. Many appear to be rated quite highly, at least if you look at market share. But even so, they're underrated. Despite the popularity of Dan McKinley's &quot;choose boring technology&quot; essay, boring languages are widely panned. People who use them are too (e.g., they're a target of essays by Paul Graham and Joel Spolsky, and other people have picked up a similar attitude).",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2015-05-24T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/monorepo/",
+      "title": "Advantages of monorepos",
+      "summary": "Here's a conversation I keep having: Someone: Did you hear that Facebook/Google uses a giant monorepo? WTF! Me: Yeah! It's really convenient, don't you think? Someone: That's THE MOST RIDICULOUS THING I've ever heard. Don't FB and Google know what a terrible idea it is to put all your code in a single repo? Me: I think engineers at FB and Google are probably familiar with using smaller repos (doesn't Junio Hamano work at Google?), and they still prefer a single huge repo for [reasons]. Someone: Oh that does sound pretty nice.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2015-05-16T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/datacenter-power/",
+      "title": "We used to build steel mills near cheap power. Now that's where we build datacenters",
+      "summary": "Why are people so concerned with hardware power consumption nowadays? Some common answers to this question are that power is critically important for phones, tablets, and laptops and that we can put more silicon on a modern chip than we can effectively use. In 2001 Patrick Gelsinger observed that if scaling continued at then-current rates, chips would have the power density of a nuclear reactor by 2005, a rocket nozzle by 2010, and the surface of the sun by 2015, implying that power density couldn't continue on its then-current path.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2015-05-03T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/dunning-kruger/",
+      "title": "Reading citations is easier than most people think",
+      "summary": "It's really common to see claims that some meme is backed by “studies” or “science”. But when I look at the actual studies, it usually turns out that the data are opposed to the claim. Here are the last few instances of this that I've run across. Dunning-Kruger A pop-sci version of Dunning-Kruger, the most common one I see cited, is that, the less someone knows about a subject, the more they think they know.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2015-03-28T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/testing/",
+      "title": "Given that we spend little effort on testing, how should we test software?",
+      "summary": "I've been reading a lot about software testing, lately. Coming from a hardware background (CPUs and hardware accelerators), it's interesting how different software testing is. Bugs in software are much easier to fix, so it makes sense to spend a lot less effort spent on testing. Because less effort is spent on testing, methodologies differ; software testing is biased away from methods with high fixed costs, towards methods with high variable costs. But that doesn't explain all of the differences, or even most of the differences.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2015-03-09T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/navigate-url/",
+      "title": "What happens when you load a URL?",
+      "summary": "I've been hearing this question a lot lately, and when I do, it reminds me how much I don't know. Here are some questions this question brings to mind. How does a keyboard work? Why can’t you press an arbitrary combination of three keys at once, except on fancy gaming keyboards? That implies something about how key presses are detected/encoded. How are keys debounced? Is there some analog logic, or is there a microcontroller in the keyboard that does this, or what? How do membrane switches work? How is the OS notified of the keypress?",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2015-03-06T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/percentile-latency/",
+      "title": "Goodhearting IQ, cholesterol, and tail latency",
+      "summary": "Most real-world problems are big enough that you can't just head for the end goal, you have to break them down into smaller parts and set up intermediate goals. For that matter, most games are that way too. “Win” is too big a goal in chess, so you might have a subgoal like don't get forked. While creating subgoals makes intractable problems tractable, it also creates the problem of determining the relative priority of different subgoals and whether or not a subgoal is relevant to the ultimate goal at all.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2015-03-04T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/customer-service/",
+      "title": "AI doesn't have to be very good to displace humans",
+      "summary": "There's an ongoing debate over whether &quot;AI&quot; will ever be good enough to displace humans and, if so, when it will happen. In this debate, the optimists tend to focus on how much AI is improving and the pessimists point to all the ways AI isn't as good as an ideal human being. I think this misses two very important factors.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2015-02-14T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/cpu-backdoors/",
+      "title": "CPU backdoors",
+      "summary": "It's generally accepted that any piece of software could be compromised with a backdoor. Prominent examples include the Sony/BMG installer, which had a backdoor built-in to allow Sony to keep users from copying the CD, which also allowed malicious third-parties to take over any machine with the software installed; the Samsung Galaxy, which has a backdoor that allowed the modem to access the device's filesystem, which also allows anyone running a fake base station to access files on the device; Lotus Notes, which had a backdoor which allowed encryption to be defeated;",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2015-02-02T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/blog-ads/",
+      "title": "Blog monetization",
+      "summary": "Does it make sense for me to run ads on my blog? I've been thinking about this lately, since Carbon Ads contacted me about putting an ad up. What are the pros and cons? This isn't a rhetorical question. I'm genuinely interested in what you think. Pros Money Hey, who couldn't use more money? And it's basically free money. Well, except for the all of the downsides. Data There's lots of studies on the impact of ads on site usage and behavior.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2015-01-23T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/new-cpu-features/",
+      "title": "What's new in CPUs since the 80s?",
+      "summary": "This is a response to the following question from David Albert: My mental model of CPUs is stuck in the 1980s: basically boxes that do arithmetic, logic, bit twiddling and shifting, and loading and storing things in memory. I'm vaguely aware of various newer developments like vector instructions (SIMD) and the idea that newer CPUs have support for virtualization (though I have no idea what that means in practice). What cool developments have I been missing? What can today's CPU do that last year's CPU couldn't?",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2015-01-10T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/julialang/",
+      "title": "A review of the Julia language",
+      "summary": "Here's a language that gives near-C performance that feels like Python or Ruby with optional type annotations (that you can feed to one of two static analysis tools) that has good support for macros plus decent-ish support for FP, plus a lot more. What's not to like? I'm mostly not going to talk about how great Julia is, though, because you can find plenty of blog posts that do that all over the internet. The last time I used Julia (around Oct. 2014), I ran into two new (to me) bugs involving bogus exceptions when processing Unicode strings.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2014-12-27T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/integer-overflow/",
+      "title": "Integer overflow checking cost",
+      "summary": "How much overhead should we expect from enabling integer overflow checks? Using a compiler flag or built-in intrinsics, we should be able to do the check with a conditional branch that branches based on the overflow flag that add and sub set. Code that looks like add %esi, %edi should turn into something like add %esi, %edi jo &lt;handle_overflow&gt;",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2014-12-16T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/malloc-tutorial/",
+      "title": "Malloc tutorial",
+      "summary": "Let's write a malloc and see how it works with existing programs! This is basically an expanded explanation of what I did after reading this tutorial by Marwan Burelle and then sitting down and trying to write my own implementation, so the steps are going to be fairly similar. The main implementation differences are that my version is simpler and more vulnerable to memory fragmentation. In terms of exposition, my style is a lot more casual.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2014-12-03T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/tech-discrimination/",
+      "title": "Markets, discrimination, and \"lowering the bar\"",
+      "summary": "Public discussions of discrimination in tech often result in someone claiming that discrimination is impossible because of market forces. Here's a quote from Marc Andreessen that sums up a common view1. Let's launch right into it. I think the critique that Silicon Valley companies are deliberately, systematically discriminatory is incorrect, and there are two reasons to believe that that's the case. ... No. 2, our companies are desperate for talent. Desperate. Our companies are dying for talent.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2014-11-30T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/linux-devs-say/",
+      "title": "TF-IDF linux commits",
+      "summary": "I was curious what different people worked on in Linux, so I tried grabbing data from the current git repository to see if I could pull that out of commit message data. This doesn't include history from before they switched to git, so it only goes back to 2005, but that's still a decent chunk of history. Here's a list of the most commonly used words (in commit messages), by the top four most frequent committers, with users ordered by number of commits.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2014-11-23T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/everything-is-broken/",
+      "title": "One week of bugs",
+      "summary": "If I had to guess, I'd say I probably work around hundreds of bugs in an average week, and thousands in a bad week. It's not unusual for me to run into a hundred new bugs in a single week. But I often get skepticism when I mention that I run into multiple new (to me) bugs per day, and that this is inevitable if we don't change how we write tests. Well, here's a log of one week of bugs, limited to bugs that were new to me that week. After a brief description of the bugs, I'll talk about what we can do to improve the situation.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2014-11-17T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/octopress-speedup/",
+      "title": "Speeding up this site by 50x",
+      "summary": "I've seen all these studies that show how a 100ms improvement in page load time has a significant effect on page views, conversion rate, etc., but I'd never actually tried to optimize my site. This blog is a static Octopress site, hosted on GitHub Pages. Static sites are supposed to be fast, and GitHub Pages uses Fastly, which is supposed to be fast, so everything should be fast, right? Not having done this before, I didn't know what to do. But in a great talk on how the internet works, Dan Espeset suggested trying webpagetest;",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2014-11-16T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/broken-builds/",
+      "title": "How often is the build broken?",
+      "summary": "I've noticed that builds are broken and tests fail a lot more often on open source projects than on “work” projects. I wasn't sure how much of that was my perception vs. reality, so I grabbed the Travis CI data for a few popular categories on GitHub1. For reference, at every place I've worked, two 9s of reliability (99% uptime) on the build would be considered bad. That would mean that the build is failing for over three and a half days a year, or seven hours per month. Even three 9s (99.9% uptime) is about forty-five minutes of downtime a month.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2014-11-09T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/empirical-pl/",
+      "title": "Literature review on the benefits of static types",
+      "summary": "There are some pretty strong statements about types floating around out there. The claims range from the oft-repeated phrase that when you get the types to line up, everything just works, to “not relying on type safety is unethical (if you have an SLA)”1, &quot;It boils down to cost vs benefit, actual studies, and mathematical axioms, not aesthetics or feelings&quot;, and I think programmers who doubt that type systems help are basically the tech equivalent of an anti-vaxxer. The first and last of these statements are from &quot;types&quot;",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2014-11-06T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/clwb-pcommit/",
+      "title": "CLWB and PCOMMIT",
+      "summary": "The latest version of the Intel manual has a couple of new instructions for non-volatile storage, like SSDs. What's that about? Before we look at the instructions in detail, let's take a look at the issues that exist with super fast NVRAM. One problem is that next generation storage technologies (PCM, 3d XPoint, etc.), will be fast enough that syscall and other OS overhead can be more expensive than the actual cost of the disk access1. Another is the impedance mismatch between the x86 memory hierarchy and persistent memory.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2014-11-04T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/2choices-eviction/",
+      "title": "Caches: LRU v. random",
+      "summary": "Once upon a time, my computer architecture professor mentioned that using a random eviction policy for caches really isn't so bad. That random eviction isn't bad can be surprising — if your cache fills up and you have to get rid of something, choosing the least recently used (LRU) is an obvious choice, since you're more likely to use something if you've used it recently. If you have a tight loop, LRU is going to be perfect as long as the loop fits in cache, but it's going to cause a miss every time if the loop doesn't fit.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2014-11-02T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/tests-v-reason/",
+      "title": "Testing v. informal reasoning",
+      "summary": "This is an off-the-cuff comment for Hacker School's Paper of the Week Read Along series for Out of the Tar Pit. I find the idea itself, which is presented in sections 7-10, at the end of the paper, pretty interesting. However, I have some objections to the motivation for the idea, which makes up the first 60% of the paper. Rather than do one of those blow-by-blow rebuttals that's so common on blogs, I'll limit my comments to one widely circulated idea that I believe is not only mistaken but actively harmful.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2014-11-02T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/assembly-intrinsics/",
+      "title": "Assembly v. intrinsics",
+      "summary": "Every once in a while, I hear how intrinsics have improved enough that it's safe to use them for high performance code. That would be nice. The promise of intrinsics is that you can write optimized code by calling out to functions (intrinsics) that correspond to particular assembly instructions. Since intrinsics act like normal functions, they can be cross platform. And since your compiler has access to more computational power than your brain, as well as a detailed model of every CPU, the compiler should be able to do a better job of micro-optimizations.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2014-10-18T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/google-wage-fixing/",
+      "title": "Google wage fixing, 11-CV-02509-LHK, ORDER DENYING PLAINTIFFS' MOTION FOR PRELIMINARY APPROVAL OF SETTLEMENTS WITH ADOBE, APPLE, GOOGLE, AND INTEL",
+      "summary": "UNITED STATES DISTRICT COURT NORTHERN DISTRICT OF CALIFORNIA SAN JOSE DIVISION IN RE: HIGH-TECH EMPLOYEE ANTITRUST LITIGATION THIS DOCUMENT RELATES TO: ALL ACTIONS Case No.: 11-CV-02509-LHK ORDER DENYING PLAINTIFFS' MOTION FOR PRELIMINARY APPROVAL OF SETTLEMENTS WITH ADOBE, APPLE, GOOGLE, AND INTEL Before the Court is a Motion for Preliminary Approval of Class Action Settlement with Defendants Adobe Systems Inc. (&quot;Adobe&quot;), Apple Inc. (&quot;Apple&quot;), Google Inc. (&quot;Google&quot;), and Intel Corp.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2014-08-13T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/verilog-vs-vhdl/",
+      "title": "Verilog Won & VHDL Lost? — You Be The Judge!",
+      "summary": "This is an archived USENET post from John Cooley on a competitive comparison between VHDL and Verilog that was done in 1997. I knew I hit a nerve. Usually when I publish a candid review of a particular conference or EDA product I typically see around 85 replies in my e-mail &quot;in&quot; box. Buried in my review of the recent Synopsys Users Group meeting, I very tersely reported that 8 out of the 9 Verilog designers managed to complete the conference's design contest yet none of the 5 VHDL designers could.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2014-08-13T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/bugalytics/",
+      "title": "Data-driven bug finding",
+      "summary": "I can't remember the last time I went a whole day without running into a software bug. For weeks, I couldn't invite anyone to Facebook events due to a bug that caused the invite button to not display on the invite screen. Google Maps has been giving me illegal and sometimes impossible directions ever since I moved to a small city. And Google Docs regularly hangs when I paste an image in, giving me a busy icon until I delete the image. It's understandable that bugs escape testing. Testing is hard.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2014-04-05T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/edit-binary/",
+      "title": "Editing binaries",
+      "summary": "Editing binaries is a trick that comes in handy a few times a year. You don't often need to, but when you do, there's no alternative. When I mention patching binaries, I get one of two reactions: complete shock or no reaction at all. As far as I can tell, this is because most people have one of these two models of the world: There exists source code. Compilers do something to source code to make it runnable. If you change the source code, different things happen. There exists a processor. The processor takes some bits and decodes them to make things happen.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2014-03-22T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/gender-gap/",
+      "title": "That bogus gender gap article",
+      "summary": "Last week, Quartz published an article titled “There is no gender gap in tech salaries”. That resulted in linkbait copycat posts all over the internet, from obscure livejournals to Smithsonian.com. The claims are awfully strong, considering that the main study cited only looked at people who graduated with a B.S. exactly one year ago, not to mention the fact that the study makes literally the opposite claim. Let's look at the evidence from the AAUW study that all these posts cite.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2014-03-08T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/anon-benchmark/",
+      "title": "That time Oracle tried to have a professor fired for benchmarking their database",
+      "summary": "In 1983, at the University of Wisconsin, Dina Bitton, David DeWitt, and Carolyn Turbyfill created a database benchmarking framework. Some of their results included (lower is better): Join without indices system joinAselB joinABprime joinCselAselB U-INGRES 10.2 9.6 9.4 C-INGRES 1.8 2.6 2.1 ORACLE &gt; 300 &gt; 300 &gt; 300 IDMnodac &gt; 300 &gt; 300 &gt; 300 IDMdac &gt; 300 &gt; 300 &gt;",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2014-03-04T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/teach-debugging/",
+      "title": "Why don't schools teach debugging?",
+      "summary": "In the fall of 2000, I took my first engineering class: ECE 352, an entry-level digital design class for first-year computer engineers. It was standing room only, filled with waitlisted students who would find seats later in the semester as people dropped out. We had been warned in orientation that half of us wouldn't survive the year. In class, We were warned again that half of us were doomed to fail, and that ECE 352 was the weed-out class that would be responsible for much of the damage. The class moved briskly.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2014-02-07T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/math-bias/",
+      "title": "Do programmers need math?",
+      "summary": "Dear David, I'm afraid my off the cuff response the other day wasn't too well thought out; when you talked about taking calc III and linear algebra, and getting resistance from one of your friends because &quot;wolfram alpha can do all of that now,&quot;",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2014-01-08T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/3c-conflict/",
+      "title": "Data alignment and caches",
+      "summary": "Here's the graph of a toy benchmark1 of page-aligned vs. mis-aligned accesses; it shows a ratio of performance between the two at different working set sizes. If this benchmark seems contrived, it actually comes from a real world example of the disastrous performance implications of using nice power of 2 alignment, or page alignment in an actual system2.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2014-01-01T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/linear-hammer/",
+      "title": "PCA is not a panacea",
+      "summary": "Earlier this year, I interviewed with a well-known tech startup, one of the hundreds of companies that claims to have harder interviews, more challenging work, and smarter employees than Google1. My first interviewer, John, gave me the standard tour: micro-kitchen stocked with a combination of healthy snacks and candy; white male 20-somethings gathered around a foosball table; bright spaces with cutesy themes; a giant TV set up for video games; and the restroom. Finally, he showed me a closet-sized conference room and we got down to business.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2013-12-12T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/hardware-unforgiving/",
+      "title": "Why hardware development is hard",
+      "summary": "In CPU design, most successful teams have a fairly long lineage and rely heavily on experienced engineers. When we look at CPU startups, teams that have a successful exist often have a core team that's been together for decades. For example, PA Semi's acquisition by Apple was a moderately successful exit, but where did that team come from? They were the SiByte team, which left after SiByte was acquired by Broadcom, and SiByte was composed of many people from DEC who had been working together for over a decade.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2013-11-09T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/discourage-oss/",
+      "title": "How to discourage open source contributions",
+      "summary": "What's the first thing you do when you find a bug or see a missing feature in an open source project? Check out the project page and submit a patch! Oh. Maybe their message is so encouraging that they get hundreds of pull requests a week, and the backlog isn't that bad. Maybe not. Giant sucker than I am, I submitted a pull request even after seeing that. All things considered, I should consider myself lucky that it's possible to submit pull requests at all. If I'm really lucky, maybe they'll get around to looking at it one day.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2013-10-26T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/randomize-hn/",
+      "title": "Randomize HN",
+      "summary": "You ever notice that there's this funny threshold for getting to the front page on sites like HN? The exact threshold varies depending on how much traffic there is, but, for articles that aren't wildly popular, there's this moment when the article is at N-1 votes. There is, perhaps, a 60% chance that the vote will come and the article will get pushed to the front page, where it will receive a slew of votes. There is, maybe, a 40% chance it will never get the vote that pushes it to the front page, causing it to languish in obscurity forever.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2013-10-03T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/pl-troll/",
+      "title": "Writing safe Verilog",
+      "summary": "Troll? That's how people write Verilog1. At my old company, we had a team of formal methods PhD's who wrote a linter that typechecked our code, based on our naming convention. For our chip (which was small for a CPU), building a model (compiling) took about five minutes, running a single short test took ten to fifteen minutes, and long tests took CPU months. The value of a linter that can run in seconds should be obvious, not even considering the fact that it can take hours of tracing through waveforms to find out why a test failed2.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2013-09-14T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/why-hardware-development-is-hard/",
+      "title": "Verilog is weird",
+      "summary": "Verilog is the most commonly used language for hardware design in America (VHDL is more common in Europe). Too bad it's so baroque. If you ever browse the Verilog questions on Stack Overflow, you'll find a large number of questions, usually downvoted, asking “why doesn't my code work?”, with code that's not just a little off, but completely wrong. Lets look at an example: “Idea is to store value of counter at the time of reset . . .",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2013-09-06T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/about/",
+      "title": "About danluu.com",
+      "summary": "About The Blog This started out as a way to jot down thoughts on areas that seem interesting but underappreciated. Since then, this site has grown to the point where it gets millions of hits a month and I see that it's commonly cited by professors in their courses and on stackoverflow. That's flattering, but more than anything else, I view that as a sign there's a desperate shortage of understandable explanation of technical topics. There's nothing here that most of my co-workers don't know (with the exception of maybe three or four posts where I propose novel ideas).",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2013-08-31T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/latency-mitigation/",
+      "title": "Latency mitigation strategies (by John Carmack)",
+      "summary": "this is an archive of an old article by John Carmack which seems to have disappeared off of the internet Abstract Virtual reality (VR) is one of the most demanding human-in-the-loop applications from a latency standpoint. The latency between the physical movement of a user’s head and updated photons from a head mounted display reaching their eyes is one of the most critical factors in providing a high quality experience.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2013-03-04T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": "2026-08-01T09:26:57.104794+00:00"
+    },
+    {
+      "url": "https://danluu.com/karajack/",
+      "title": "Kara Swisher interview of Jack Dorsey",
+      "summary": "This is a transcript of the Kara Swisher / Jack Dorsey interview from 2/12/2019, made by parsing the original Tweets because I wanted to be able to read this linearly. There's a &quot;moment&quot; that tries to track this, but since it doesn't distinguish between sub-threads in any way, you can't tell the difference between end of a thread and a normal reply. This linearization of the interview marks each thread break with a page break and provides some context from upthread where relevant (in grey text).",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2013-02-11T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/bitc-retrospective/",
+      "title": "Jonathan Shapiro's Retrospective Thoughts on BitC",
+      "summary": "This is an archive of the Jonathan Shapiro's &quot;Retrospective Thoughts on BitC&quot; that seems to have disappeared from the internet; at the time, BitC was aimed at the same niche as Rust Jonathan S. Shapiro shap at eros-os.org Fri Mar 23 15:06:41 PDT 2012 By now it will be obvious to everyone that I have stopped work on BitC. An explanation of why seems long overdue. One answer is that work on Coyotos stopped when I joined Microsoft, and the work that I am focused on now doesn't really require (or seem to benefit from) BitC.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2012-03-22T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/open-social-networks/",
+      "title": "Are closed social networks inevitable?",
+      "summary": "This is an archive of an old Google Buzz conversation (circa 2010?) on a variety of topics, including whether or not it's inevetible that a closed platform will dominate social. Piaw: Social networks will be dominated primarily by network effects. That means in the long run, Facebook will dominate all the others. Rebecca: ... which is also why no one company should dominate it. &quot;The Social Graph&quot; and its associated apps should be like the internet, distributed and not confined to one company's servers.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2009-12-31T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/mit-stanford/",
+      "title": "How does Boston compare to SV and what do MIT and Stanford have to do with it?",
+      "summary": "This is an archive of an old Google Buzz conversation on MIT vs. Stanford and Silicon Valley vs. Boston There's no reason why the Boston area shouldn't be as much a hotbed of startups as Silicon Valley is. By contrast, there are lots of reasons why NYC is no good for startups. Nevertheless, Paul Graham gave up on the Boston area, so there must be something that hinders startup formation in the area. Kevin: This has nothing to do with money, or talents, or what it. All it matters is &quot;entrepreneur density&quot;.",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2009-12-31T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://danluu.com/bioware/",
+      "title": "Work-life balance at Bioware",
+      "summary": "This is an archive of some posts in a forum thread titled &quot;Beware of Bioware&quot; in a now defunct forum, with comments from that forum as well as blog comments from a now defunct blog that archived that made the first attempt to archive this content. The original posts were deleted shortly after being posted, replaced with &quot;big scary company vs. li'l ol' me.&quot;",
+      "source_name": "Dan Luu (经典系统工程)",
+      "published_at": "2008-05-30T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    }
+  ]
+}

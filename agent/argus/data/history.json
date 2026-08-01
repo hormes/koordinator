@@ -1,0 +1,196 @@
+{
+  "seen": [
+    {
+      "key": "https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.3.0rc23",
+      "url": "https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.3.0rc23",
+      "title": "NVIDIA/TensorRT-LLM v1.3.0rc23",
+      "date": "2026-07-31T18:55:20+00:00",
+      "status": "pushed",
+      "seen_at": "2026-08-01T09:26:57.102080+00:00"
+    },
+    {
+      "key": "https://github.com/Project-HAMi/HAMi",
+      "url": "https://github.com/Project-HAMi/HAMi",
+      "title": "Project-HAMi/HAMi",
+      "date": "2026-07-31T11:05:48+00:00",
+      "status": "pushed",
+      "seen_at": "2026-08-01T09:26:57.102100+00:00"
+    },
+    {
+      "key": "https://github.com/mental2008/awesome-papers",
+      "url": "https://github.com/mental2008/awesome-papers",
+      "title": "mental2008/awesome-papers",
+      "date": "2026-07-31T08:50:24+00:00",
+      "status": "pushed",
+      "seen_at": "2026-08-01T09:26:57.102110+00:00"
+    },
+    {
+      "key": "https://github.com/feichai0017/loom-kernels",
+      "url": "https://github.com/feichai0017/loom-kernels",
+      "title": "feichai0017/loom-kernels",
+      "date": "2026-08-01T09:11:05+00:00",
+      "status": "pushed",
+      "seen_at": "2026-08-01T09:26:57.102117+00:00"
+    },
+    {
+      "key": "https://github.com/gty111/gLLM",
+      "url": "https://github.com/gty111/gLLM",
+      "title": "gty111/gLLM",
+      "date": "2026-08-01T08:45:15+00:00",
+      "status": "pushed",
+      "seen_at": "2026-08-01T09:26:57.102125+00:00"
+    },
+    {
+      "key": "https://github.com/xsmccc/Prism-Infer",
+      "url": "https://github.com/xsmccc/Prism-Infer",
+      "title": "xsmccc/Prism-Infer",
+      "date": "2026-08-01T08:19:05+00:00",
+      "status": "pushed",
+      "seen_at": "2026-08-01T09:26:57.102133+00:00"
+    },
+    {
+      "key": "https://github.com/MicheleCampi/vllm-coldstart-operator",
+      "url": "https://github.com/MicheleCampi/vllm-coldstart-operator",
+      "title": "MicheleCampi/vllm-coldstart-operator",
+      "date": "2026-08-01T08:17:59+00:00",
+      "status": "pushed",
+      "seen_at": "2026-08-01T09:26:57.102140+00:00"
+    },
+    {
+      "key": "https://github.com/penta2himajin/qwisp",
+      "url": "https://github.com/penta2himajin/qwisp",
+      "title": "penta2himajin/qwisp",
+      "date": "2026-08-01T07:51:12+00:00",
+      "status": "pushed",
+      "seen_at": "2026-08-01T09:26:57.102147+00:00"
+    },
+    {
+      "key": "arxiv:2607.28150",
+      "url": "http://arxiv.org/abs/2607.28150v1",
+      "title": "SmartGen: Seamless Disaggregated LLM Inference with Selective KV Cache Transfer",
+      "date": "2026-07-30T12:56:05+00:00",
+      "status": "pushed",
+      "seen_at": "2026-08-01T09:26:57.102157+00:00"
+    },
+    {
+      "key": "arxiv:2607.27187",
+      "url": "http://arxiv.org/abs/2607.27187v1",
+      "title": "A Photonic-CXL Memory Appliance for Scalable KV Cache Management in LLM Inference",
+      "date": "2026-07-29T17:55:38+00:00",
+      "status": "pushed",
+      "seen_at": "2026-08-01T09:26:57.102164+00:00"
+    },
+    {
+      "key": "arxiv:2607.27090",
+      "url": "http://arxiv.org/abs/2607.27090v1",
+      "title": "InferScale: GPU-Native KV Injection for Personalized LLM Serving",
+      "date": "2026-07-29T16:18:22+00:00",
+      "status": "pushed",
+      "seen_at": "2026-08-01T09:26:57.102172+00:00"
+    },
+    {
+      "key": "arxiv:2607.26475",
+      "url": "http://arxiv.org/abs/2607.26475v1",
+      "title": "DualDecoder: Accelerate Long Context LLM Inference by Predictive Prefetch",
+      "date": "2026-07-29T05:01:42+00:00",
+      "status": "pushed",
+      "seen_at": "2026-08-01T09:26:57.102179+00:00"
+    },
+    {
+      "key": "arxiv:2607.26316",
+      "url": "http://arxiv.org/abs/2607.26316v1",
+      "title": "Route-Block Membership Selects Packed-AWQ Arithmetic: A Controlled Single-Fixture Mechanism Study",
+      "date": "2026-07-28T22:25:41+00:00",
+      "status": "pushed",
+      "seen_at": "2026-08-01T09:26:57.102187+00:00"
+    },
+    {
+      "key": "https://developer.nvidia.com/blog/co-designing-ai-model-attention-for-fast-interactive-long-context-inference/",
+      "url": "https://developer.nvidia.com/blog/co-designing-ai-model-attention-for-fast-interactive-long-context-inference/",
+      "title": "Co-Designing AI Model Attention for Fast, Interactive Long-Context Inference",
+      "date": "2026-07-31T14:16:17+00:00",
+      "status": "pushed",
+      "seen_at": "2026-08-01T09:26:57.102194+00:00"
+    },
+    {
+      "key": "https://developer.nvidia.com/blog/nvidia-video-codec-sdk-13-1-zero-copy-transcode-av1-b-frames-and-frame-accurate-seek/",
+      "url": "https://developer.nvidia.com/blog/nvidia-video-codec-sdk-13-1-zero-copy-transcode-av1-b-frames-and-frame-accurate-seek/",
+      "title": "NVIDIA Video Codec SDK 13.1: Zero-Copy Transcode, AV1 B-Frames, and Frame-Accurate Seek",
+      "date": "2026-07-31T07:13:02+00:00",
+      "status": "pushed",
+      "seen_at": "2026-08-01T09:26:57.102201+00:00"
+    },
+    {
+      "key": "https://developer.nvidia.com/blog/run-high-performance-core-math-at-scale-with-nvidia-nvmath-python/",
+      "url": "https://developer.nvidia.com/blog/run-high-performance-core-math-at-scale-with-nvidia-nvmath-python/",
+      "title": "Run High-Performance Core Math at Scale with NVIDIA nvmath-python",
+      "date": "2026-07-30T14:43:04+00:00",
+      "status": "pushed",
+      "seen_at": "2026-08-01T09:26:57.102208+00:00"
+    },
+    {
+      "key": "https://github.com/achappey/aihappey-ai",
+      "url": "https://github.com/achappey/aihappey-ai",
+      "title": "achappey/aihappey-ai",
+      "date": "2026-08-01T08:55:59+00:00",
+      "status": "rejected",
+      "seen_at": "2026-08-01T09:26:57.102219+00:00"
+    },
+    {
+      "key": "https://github.com/kstevica/captain-claw",
+      "url": "https://github.com/kstevica/captain-claw",
+      "title": "kstevica/captain-claw",
+      "date": "2026-08-01T08:44:17+00:00",
+      "status": "rejected",
+      "seen_at": "2026-08-01T09:26:57.102227+00:00"
+    },
+    {
+      "key": "https://github.com/edjafarov/kiagent-core",
+      "url": "https://github.com/edjafarov/kiagent-core",
+      "title": "edjafarov/kiagent-core",
+      "date": "2026-08-01T08:32:19+00:00",
+      "status": "rejected",
+      "seen_at": "2026-08-01T09:26:57.102234+00:00"
+    },
+    {
+      "key": "https://github.com/spiceai/spiceai",
+      "url": "https://github.com/spiceai/spiceai",
+      "title": "spiceai/spiceai",
+      "date": "2026-08-01T09:01:12+00:00",
+      "status": "rejected",
+      "seen_at": "2026-08-01T09:26:57.102240+00:00"
+    },
+    {
+      "key": "https://github.com/suhaib0764/miRNA-Enrichment-Insight-Engine",
+      "url": "https://github.com/suhaib0764/miRNA-Enrichment-Insight-Engine",
+      "title": "suhaib0764/miRNA-Enrichment-Insight-Engine",
+      "date": "2026-08-01T07:54:33+00:00",
+      "status": "rejected",
+      "seen_at": "2026-08-01T09:26:57.102261+00:00"
+    },
+    {
+      "key": "https://kubernetes.io/blog/2026/07/31/kubernetes-v1-37-sneak-peek/",
+      "url": "https://kubernetes.io/blog/2026/07/31/kubernetes-v1-37-sneak-peek/",
+      "title": "Kubernetes v1.37 Sneak Peek",
+      "date": "2026-07-31T08:00:00+00:00",
+      "status": "rejected",
+      "seen_at": "2026-08-01T09:26:57.102267+00:00"
+    },
+    {
+      "key": "https://developer.nvidia.com/blog/four-ways-to-deploy-more-secure-ai-agents/",
+      "url": "https://developer.nvidia.com/blog/four-ways-to-deploy-more-secure-ai-agents/",
+      "title": "Four Ways to Deploy More Secure AI Agents",
+      "date": "2026-07-30T13:09:59+00:00",
+      "status": "rejected",
+      "seen_at": "2026-08-01T09:26:57.102274+00:00"
+    },
+    {
+      "key": "https://research.google/blog/science-one-framework-a-verifiable-autonomous-research-framework-via-chain-of-evidence/",
+      "url": "https://research.google/blog/science-one-framework-a-verifiable-autonomous-research-framework-via-chain-of-evidence/",
+      "title": "Science One Framework: A verifiable autonomous research framework via Chain-of-Evidence",
+      "date": "2026-07-30T12:36:36+00:00",
+      "status": "rejected",
+      "seen_at": "2026-08-01T09:26:57.102281+00:00"
+    }
+  ]
+}

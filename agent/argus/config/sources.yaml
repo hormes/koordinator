@@ -1,0 +1,136 @@
+# 抓取源配置 —— 聚焦 SysML (Systems for ML)、云原生与硬件加速
+window_hours: 48
+
+arxiv:
+  # arXiv 按工作日批次公告、周末停更，且分类+关键词交集稀疏，
+  # 24h 窗口常抓不到论文；单独放宽到 96h（去重按 arxiv_id，重复抓取不会重复推送）。
+  window_hours: 96
+  categories: [cs.DC, cs.PF]
+  keywords:
+    - "LLM training"
+    - "GPU scheduling"
+    - "vLLM"
+    - "Megatron"
+    - "NCCL"
+    - "RDMA"
+    - "KV Cache"
+    - "FlashAttention"
+    - "K8s"
+  max_results: 50
+
+github:
+  topics:
+    - k8s-scheduler
+    - gpu-virtualization
+    - llm-inference
+  repos:
+    - vllm-project/vllm
+    - volcano-sh/volcano
+    - ray-project/ray
+    - kubernetes/kubernetes
+    - NVIDIA/TensorRT-LLM
+    - stas00/ml-engineering
+
+rss:
+  # 原生可用的官方 feed
+  - {name: Kubernetes,   url: "https://kubernetes.io/feed.xml"}
+  - {name: NVIDIA Tech,  url: "https://developer.nvidia.com/blog/feed/"}
+  - {name: PyTorch,      url: "https://pytorch.org/blog/feed/"}
+  - {name: Google Research, url: "https://research.google/blog/rss/"}
+  - {name: Meta Eng,    url: "https://engineering.fb.com/feed/"}
+  - {name: Anyscale,     url: "https://www.anyscale.com/rss.xml"}
+  - {name: Modal,        url: "https://modal.com/blog/atom.xml"}
+  - {name: Hugging Face, url: "https://huggingface.co/blog/feed.xml"}
+  # 官方无 RSS / 常挡爬虫，走 RSSHub 桥接（公共实例可能限流，建议自建 RSSHub 更稳）
+  # Anthropic 的 news / engineering 是两个独立页面，RSSHub 路由也分开，需分别订阅
+  - name: Anthropic
+    urls:
+      - "https://rsshub.rssforever.com/anthropic/news"
+      - "https://rsshub.rssforever.com/anthropic/engineering"
+  - {name: OpenAI,       url: "https://rsshub.rssforever.com/openai/research"}
+
+  # ==========================================
+  # 1. GPU 芯片、算子与显存优化 (Kernel & Silicon)
+  # catalog: true → 该源全部文章元数据存入 data/catalog.json，供「考古回顾」板块采样
+  # ==========================================
+  - {name: "Tri Dao (FlashAttention 作者)",           url: "https://tridao.me/feed.xml",              catalog: true}
+  - {name: "Dylan Patel (SemiAnalysis 算力拆解)",      url: "https://semianalysis.com/feed/",          catalog: true}  # www 与无斜杠均 301，直接用最终地址
+  # Horace He (PyTorch 编译器核心)：horace.io 无 RSS（rss/feed/atom/index.xml 均 404，2026-08 实测）
+  # - {name: "Horace He (PyTorch 编译器核心)",         url: "https://horace.io/feed.xml",              catalog: true}
+  # timdettmers.com 证书错误为间歇性（CDN 节点不稳，2026-08 实测时好时坏）；证书错误已改为快速失败，失败当天自动跳过、次日重试
+  - {name: "Tim Dettmers (bitsandbytes/量化)",        url: "https://timdettmers.com/feed/",           catalog: true}
+
+  # ==========================================
+  # 2. 推理经济学、SysML 与大模型架构 (Inference & Systems)
+  # ==========================================
+  - {name: "Finbarr Timbers (推理成本与 FLOPs 拆解)",  url: "https://www.artfintel.com/feed",          catalog: true}  # Substack 证书只覆盖 www，裸域 SSL 失败
+  - {name: "Lilian Weng (OpenAI 深度综述)",           url: "https://lilianweng.github.io/index.xml",  catalog: true}
+  - {name: "Chip Huyen (ML Systems 工程)",            url: "https://huyenchip.com/feed.xml",          catalog: true}
+  - {name: "Sebastian Raschka (Ahead of AI 架构拆解)", url: "https://magazine.sebastianraschka.com/feed", catalog: true}
+  - {name: "Eugene Yan (Amazon LLM 系统设计)",         url: "https://eugeneyan.com/rss/",              catalog: true}  # 注意：/feed.xml 是 404，正确路径为 /rss/
+
+  # ==========================================
+  # 3. K8s、Linux 内核与性能工程基本功 (Linux & Cloud Native)
+  # ==========================================
+  - {name: "Brendan Gregg (eBPF 与火焰图祖师爷)",     url: "https://www.brendangregg.com/blog/rss.xml", catalog: true}
+  - {name: "Draveness (面向信仰编程/K8s源码)",        url: "https://draven.co/feed.xml",              catalog: true}  # draveness.me 已 301 迁移到 draven.co
+  - {name: "Dan Luu (经典系统工程)",                 url: "https://danluu.com/atom.xml",             catalog: true}
+
+# 「考古回顾」板块：从 catalog 随机抽候选，LLM 结合当日内容选旧文推荐（缺省值见 src/config.py）
+archaeology:
+  enabled: true
+  daily_count: 2            # 每天推荐条数
+  sample_size: 100          # 随机抽给 LLM 的候选标题数
+  repeat_cooldown_days: 14  # 同一篇 2 周内不重复推送
+
+# LLM 配置（API key 仍走环境变量，不写进此文件；env 的 LLM_* 可覆盖这里）
+llm:
+  # —— 单后端模式（默认）——
+  provider: gemini            # gemini | deepseek | openai | claude
+  model: gemini-3.1-flash-lite     # 留空用该 provider 默认模型
+  # 端点：按所选 provider 填对应的一行，其余注释掉；openai 官方可留空
+  base_url: "https://generativelanguage.googleapis.com/v1beta/openai/"   # gemini
+  # base_url: "https://api.deepseek.com"                                  # deepseek
+  # base_url: ""                                                          # openai 官方默认
+
+  # —— 多后端池模式（可选）——
+  # 取消注释 backends 即启用：轮询分发 + 每后端独立限流 + 429 冷却故障转移，
+  # 等效吞吐 = 各后端 rpm 之和。启用后上面的 provider/model/base_url 被忽略。
+  # api_key_env 指定从哪个环境变量读 key（不写进此文件）。
+  #
+  # 【白票技巧】Gemini 免费额度是“按项目按模型”计 RPM（配额名 …PerProjectPerModel），
+  # 所以【同一个 key、不同模型】各有独立的 RPM 桶，直接叠加，无需多账号：
+  # backends:
+  #   - {provider: gemini, model: gemini-2.5-flash,      base_url: "https://generativelanguage.googleapis.com/v1beta/openai/", api_key_env: GEMINI_API_KEY, rpm: 10}
+  #   - {provider: gemini, model: gemini-2.0-flash,      base_url: "https://generativelanguage.googleapis.com/v1beta/openai/", api_key_env: GEMINI_API_KEY, rpm: 15}
+  #   - {provider: gemini, model: gemini-2.0-flash-lite, base_url: "https://generativelanguage.googleapis.com/v1beta/openai/", api_key_env: GEMINI_API_KEY, rpm: 30}
+  #   # 还可再叠：第二个 Google 项目的 key（api_key_env: GEMINI_API_KEY_2），或别的 provider：
+  #   # - {provider: deepseek, model: deepseek-chat, base_url: "https://api.deepseek.com", api_key_env: DEEPSEEK_API_KEY, rpm: 0}
+  #   # rpm 数值以各模型免费档实际 RPM 为准（去 ai.dev/rate-limit 查），设略低于上限留余量。
+
+# 邮件配置（只放非隐私项）。凭证 SMTP_USER/SMTP_PASSWORD/RESEND_API_KEY 和
+# 个人信息 EMAIL_FROM/EMAIL_TO 都在 .env。env 的 MAIL_PROVIDER/SMTP_HOST/SMTP_PORT 可覆盖这里。
+mail:
+  provider: smtp              # smtp | resend
+  host: smtp.gmail.com        # smtp 用；resend 忽略
+  port: 465                   # 465=SSL, 587=STARTTLS
+
+# LLM 分析阈值与正文长度（缺省值见 src/config.py 的 AnalyzerConfig）
+analyzer:
+  min_score: 7        # 进入简报的最低相关性分
+  max_llm_chars: 8000 # 送给 LLM 的正文长度上限
+
+# 网络请求重试（对超时/传输错误/429/5xx 生效）
+retry:
+  attempts: 10          # 额外重试次数（总尝试 = attempts + 1），尽量保成功率
+  backoff: 1.5          # 指数退避底数（单次等待上限 30s）
+  llm_max_retries: 10   # 传给 openai/anthropic SDK 的内置重试次数
+  backend_cooldown: 20  # 后端池：某后端触发限流后的冷却秒数
+
+# 各阶段并发上限
+concurrency:
+  jina: 8
+  llm: 2
+  # LLM 每分钟请求数上限（适配免费额度的 RPM 限制；0=不限速）。
+  # 现在每条内容只调 1 次（打分+提炼已合并）。Gemini 免费档约 5 RPM，设 4 留余量。
+  llm_rpm: 4

@@ -1,0 +1,96 @@
+{
+  "feed_url": "https://huyenchip.com/feed.xml",
+  "source_name": "Chip Huyen (ML Systems 工程)",
+  "entries": [
+    {
+      "url": "https://huyenchip.com//2025/01/16/ai-engineering-pitfalls.html",
+      "title": "Common pitfalls when building generative AI applications",
+      "summary": "As we’re still in the early days of building applications with foundation models, it’s normal to make mistakes. This is a quick note with examples of some of the most common pitfalls that I’ve seen, both from public case studies and from my personal experience. Because these pitfalls are common, if you’ve worked on any AI product, you’ve probably seen them before. 1.",
+      "source_name": "Chip Huyen (ML Systems 工程)",
+      "published_at": "2025-01-15T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://huyenchip.com//2025/01/07/agents.html",
+      "title": "Agents",
+      "summary": "Intelligent agents are considered by many to be the ultimate goal of AI. The classic book by Stuart Russell and Peter Norvig, Artificial Intelligence: A Modern Approach (Prentice Hall, 1995), defines the field of AI research as “the study and design of rational agents.” The unprecedented capabilities of foundation models have opened the door to agentic applications that were previously unimaginable. These new capabilities make it finally possible to develop autonomous, intelligent agents to act as our assistants, coworkers, and coaches.",
+      "source_name": "Chip Huyen (ML Systems 工程)",
+      "published_at": "2025-01-06T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://huyenchip.com//2024/07/25/genai-platform.html",
+      "title": "Building A Generative AI Platform",
+      "summary": "After studying how companies deploy generative AI applications, I noticed many similarities in their platforms. This post outlines the common components of a generative AI platform, what they do, and how they are implemented. I try my best to keep the architecture general, but certain applications might deviate. This is what the overall architecture looks like. This is a pretty complex system. This post will start from the simplest architecture and progressively add more components. In its simplest form, your application receives a query and sends it to the model.",
+      "source_name": "Chip Huyen (ML Systems 工程)",
+      "published_at": "2024-07-24T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://huyenchip.com//2024/04/17/personal-growth.html",
+      "title": "Measuring personal growth",
+      "summary": "My founder friends constantly think about growth. They think about how to measure their business growth and how to get to the next order of magnitude scale. If they’re making $1M ARR today, they think about how to get to $10M ARR. If they have 1,000 users today, they think about how to get to 10,000 users. This made me wonder if/how people are measuring personal growth. I don’t want to use metrics like net worth or the number of followers, because that’s not what I live for.",
+      "source_name": "Chip Huyen (ML Systems 工程)",
+      "published_at": "2024-04-16T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://huyenchip.com//2024/03/14/ai-oss.html",
+      "title": "What I learned from looking at 900 most popular open source AI tools",
+      "summary": "[Hacker News discussion, LinkedIn discussion, Twitter thread] Update (Feb 2026): The full list of open source AI repos is hosted at Good AI List, updated daily. It’s balooned to 15K repos, and you can submit missing repos. You can also find some of them on my cool-llm-repos list on GitHub. Four years ago, I did an analysis of the open source ML ecosystem. Since then, the landscape has changed, so I revisited the topic. This time, I focused exclusively on the stack around foundation models. Data I searched GitHub using the keywords gpt, llm, and generative ai.",
+      "source_name": "Chip Huyen (ML Systems 工程)",
+      "published_at": "2024-03-13T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://huyenchip.com//2024/02/28/predictive-human-preference.html",
+      "title": "Predictive Human Preference: From Model Ranking to Model Routing",
+      "summary": "A challenge of building AI applications is choosing which model to use. What if we don’t have to? What if we can predict the best model for any prompt? Predictive human preference aims to predict which model users might prefer for a specific query. Human preference has emerged to be both the Northstar and a powerful tool for AI model development. Human preference guides post-training techniques including RLHF and DPO. Human preference is also used to rank AI models, as used by LMSYS’s Chatbot Arena.",
+      "source_name": "Chip Huyen (ML Systems 工程)",
+      "published_at": "2024-02-27T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://huyenchip.com//2024/01/16/sampling.html",
+      "title": "Generation configurations: temperature, top-k, top-p, and test time compute",
+      "summary": "ML models are probabilistic. Imagine that you want to know what’s the best cuisine in the world. If you ask someone this question twice, a minute apart, their answers both times should be the same. If you ask a model the same question twice, its answer can change. If the model thinks that Vietnamese cuisine has a 70% chance of being the best cuisine and Italian cuisine has a 30% chance, it’ll answer “Vietnamese” 70% of the time, and “Italian” 30%. This probabilistic nature makes AI great for creative tasks.",
+      "source_name": "Chip Huyen (ML Systems 工程)",
+      "published_at": "2024-01-15T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://huyenchip.com//2023/10/10/multimodal.html",
+      "title": "Multimodality and Large Multimodal Models (LMMs)",
+      "summary": "For a long time, each ML model operated in one data mode – text (translation, language modeling), image (object detection, image classification), or audio (speech recognition). However, natural intelligence is not limited to just a single modality. Humans can read, talk, and see. We listen to music to relax and watch out for strange noises to detect danger. Being able to work with multimodal data is essential for us or any AI to operate in the real world.",
+      "source_name": "Chip Huyen (ML Systems 工程)",
+      "published_at": "2023-10-09T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://huyenchip.com//2023/08/16/llm-research-open-challenges.html",
+      "title": "Open challenges in LLM research",
+      "summary": "[LinkedIn discussion, Twitter thread] Never before in my life had I seen so many smart people working on the same goal: making LLMs better. After talking to many people working in both industry and academia, I noticed the 10 major research directions that emerged. The first two directions, hallucinations and context learning, are probably the most talked about today. I’m the most excited about numbers 3 (multimodality), 5 (new architecture), and 6 (GPU alternatives). 1. Reduce and measure hallucinations Hallucination is a heavily discussed topic already so I’ll be quick.",
+      "source_name": "Chip Huyen (ML Systems 工程)",
+      "published_at": "2023-08-15T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    },
+    {
+      "url": "https://huyenchip.com//2023/06/07/generative-ai-strategy.html",
+      "title": "Generative AI Strategy",
+      "summary": "I had a lot of fun preparing the talk: “Leadership needs us to do generative AI. What do we do?” for Fully Connected. The idea for the talk came from many conversations I’ve had recently with friends who need to figure out their generative AI strategy, but aren’t sure what exactly to do. This talk is a simple framework to explore what to do with generative AI. Many ideas are still being fleshed out. I hope to convert this into a proper post when I have more time. In the meantime, I’d love to hear from your experience through this process.",
+      "source_name": "Chip Huyen (ML Systems 工程)",
+      "published_at": "2023-06-06T16:00:00+00:00",
+      "added_at": "2026-08-01T06:29:11.894672+00:00",
+      "recommended_at": null
+    }
+  ]
+}

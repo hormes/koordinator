@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Infra Digest · {{ day }}</title>
+  <style>
+    @media only screen and (max-width: 960px) {
+      .container { width: 100% !important; }
+    }
+  </style>
+</head>
+<body style="margin:0;padding:0;background-color:#f6f8fa;color:#1f2328;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color:#f6f8fa;padding:24px 0;">
+    <tr>
+      <td align="center">
+        <table role="presentation" align="center" width="960" cellpadding="0" cellspacing="0" class="container" style="width:960px;max-width:960px;margin:0 auto;background-color:#ffffff;border:1px solid #d0d7de;border-radius:12px;overflow:hidden;">
+          <!-- Header -->
+          <tr>
+            <td style="padding:28px 32px;background:linear-gradient(135deg,#0969da 0%,#0a53be 100%);">
+              <div style="font-size:22px;font-weight:700;color:#ffffff;">AI Infra Digest</div>
+              <div style="font-size:13px;color:#dbe9ff;margin-top:6px;">{{ day }} · 今日精选 {{ total }} 条硬核情报</div>
+            </td>
+          </tr>
+
+          {% for section in sections %}
+          <tr>
+            <td style="padding:20px 32px 4px 32px;">
+              <div style="font-size:16px;font-weight:700;color:#0969da;border-bottom:1px solid #d0d7de;padding-bottom:8px;">{{ section.title }}</div>
+            </td>
+          </tr>
+          {% for a in section.entries %}
+          <tr>
+            <td style="padding:12px 32px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color:#f6f8fa;border:1px solid #d0d7de;border-radius:8px;">
+                <tr>
+                  <td style="padding:16px;">
+                    <div style="margin-bottom:6px;">
+                      <span style="display:inline-block;font-size:11px;font-weight:600;color:#1a7f37;background-color:#dafbe1;border:1px solid #4ac26b;border-radius:10px;padding:2px 10px;">{{ a.analysis.category }}</span>
+                      <span style="display:inline-block;font-size:11px;color:#656d76;margin-left:6px;">score {{ a.relevance_score }}/10</span>
+                    </div>
+                    <a href="{{ a.link }}" style="font-size:15px;font-weight:700;color:#1f2328;text-decoration:none;">{{ a.analysis.title }}</a>
+                    <div style="font-size:13px;color:#57606a;margin-top:8px;line-height:1.5;">{{ a.analysis.one_sentence_takeaway }}</div>
+                    {% if a.analysis.key_innovations %}
+                    <ul style="margin:10px 0 0 0;padding-left:18px;color:#656d76;font-size:12px;line-height:1.6;">
+                      {% for k in a.analysis.key_innovations %}<li>{{ k }}</li>{% endfor %}
+                    </ul>
+                    {% endif %}
+                    {% if a.analysis.infra_impact %}
+                    <div style="font-size:12px;color:#656d76;margin-top:10px;border-left:2px solid #0969da;padding-left:10px;"><b style="color:#1f2328;">Infra 影响：</b>{{ a.analysis.infra_impact }}</div>
+                    {% endif %}
+                    <div style="margin-top:10px;"><span style="font-size:11px;color:#6e7781;">{{ a.item.source_name }}</span></div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          {% endfor %}
+          {% endfor %}
+
+          <!-- Footer -->
+          <tr>
+            <td style="padding:20px 32px;border-top:1px solid #d0d7de;">
+              <div style="font-size:11px;color:#656d76;text-align:center;">由 AI Infra Digest 自动生成 · 全文已归档至本地知识库 artifacts/{{ day }}/</div>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>
